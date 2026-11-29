@@ -1,5 +1,5 @@
 {
- "updated": "Sun 29 Nov 14:46 MYT",
+ "updated": "Sun 29 Nov 14:51 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "BfzqSg",
+   "time": "14:51",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=BfzqSghTjKKvFh6oUW6KoBVqbkUtQzZ2onEFNkU9pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "BfzqSghTjKKvFh6oUW6KoBVqbkUtQzZ2onEFNkU9pump"
+  },
   {
    "symbol": "USDC",
    "time": "14:44",
@@ -114,18 +122,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump"
-  },
-  {
-   "symbol": "ATX",
-   "time": "07:07",
-   "status": "Scanner killed: liq $1.7K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=CajDcXd6rbCCemwX1XXVHyG2UYypFtoFDFo7imahpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "CajDcXd6rbCCemwX1XXVHyG2UYypFtoFDFo7imahpump"
   }
  ],
  "funnel": {
-  "seen": 38,
+  "seen": 39,
   "passed": 3,
   "kills": {
    "liq $NK": 19,
@@ -171,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-29T14:46:27+08:00",
+ "updated_at": "2026-11-29T14:51:32+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
