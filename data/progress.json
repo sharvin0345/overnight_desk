@@ -1,5 +1,5 @@
 {
- "updated": "Sun 29 Nov 08:06 MYT",
+ "updated": "Sun 29 Nov 10:01 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,6 +12,22 @@
  "trades": [],
  "coins": [
   {
+   "symbol": "5kSb4S",
+   "time": "09:06",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=5kSb4SXkM96jvXm4RXc4KkuMMw4cQSKJHNkf9L9Hpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "5kSb4SXkM96jvXm4RXc4KkuMMw4cQSKJHNkf9L9Hpump"
+  },
+  {
+   "symbol": "PUBG2",
+   "time": "08:07",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=Eaf7JjKRPDFbW1SGMoaZu4NhWPUDzzgTgfY68hu1pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Eaf7JjKRPDFbW1SGMoaZu4NhWPUDzzgTgfY68hu1pump"
+  },
+  {
    "symbol": "AI",
    "time": "07:58",
    "status": "Waiting for the 10 min mark",
@@ -22,8 +38,8 @@
   {
    "symbol": "545ETZ",
    "time": "07:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: dropped: unknown to DexScreener",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump"
   },
@@ -106,31 +122,16 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=A9FM8qdxu1Z6W5fc2WKE4EGf7XRTd9ZbdUE8iRLRpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "A9FM8qdxu1Z6W5fc2WKE4EGf7XRTd9ZbdUE8iRLRpump"
-  },
-  {
-   "symbol": "Mona",
-   "time": "02:05",
-   "status": "Analyst refused: no data: liquidity",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=jQ3R6wx1Mb6fQAkstCTfqkhgaC69UrueYmFLLu3pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "jQ3R6wx1Mb6fQAkstCTfqkhgaC69UrueYmFLLu3pump"
-  },
-  {
-   "symbol": "5c4MHf",
-   "time": "01:02",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=5c4MHf9o7HUus3DfBN88eNqUrQ1iR9mAstLv2e7ipump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "5c4MHf9o7HUus3DfBN88eNqUrQ1iR9mAstLv2e7ipump"
   }
  ],
  "funnel": {
-  "seen": 34,
+  "seen": 35,
   "passed": 3,
   "kills": {
-   "liq $NK": 15,
+   "liq $NK": 16,
    "+N% in Nh": 1,
-   "top N hold N%": 1
+   "top N hold N%": 1,
+   "dropped: unknown to DexScreener": 1
   },
   "refusals": {
    "insiders hold 39%": 1,
@@ -170,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-29T08:06:45+08:00",
+ "updated_at": "2026-11-29T10:01:51+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
