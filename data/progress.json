@@ -1,5 +1,5 @@
 {
- "updated": "Sun 29 Nov 16:03 MYT",
+ "updated": "Sun 29 Nov 17:59 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -14,8 +14,8 @@
   {
    "symbol": "SI",
    "time": "16:03",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: +14148% in 1h",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=MLGKxR8m1F9BbzsZbwyj3p9tpv7hsfQM46niEetpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "MLGKxR8m1F9BbzsZbwyj3p9tpv7hsfQM46niEetpump"
   },
@@ -129,7 +129,7 @@
   "passed": 1,
   "kills": {
    "liq $NK": 16,
-   "+N% in Nh": 1,
+   "+N% in Nh": 2,
    "top N hold N%": 1,
    "dropped: unknown to DexScreener": 1
   },
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-29T16:03:54+08:00",
+ "updated_at": "2026-11-29T17:59:26+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
