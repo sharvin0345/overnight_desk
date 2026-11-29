@@ -1,5 +1,5 @@
 {
- "updated": "Mon 30 Nov 04:06 MYT",
+ "updated": "Mon 30 Nov 06:00 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,18 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "anPJPn",
+   "symbol": "DOGGO",
+   "time": "05:06",
+   "status": "Scanner killed: liq $2.7K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump"
+  },
+  {
+   "symbol": "FOMO",
    "time": "04:05",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.5K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=anPJPnBKndDWCg5wSMR5HivBBjs5pSszguYuQ4Wpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "anPJPnBKndDWCg5wSMR5HivBBjs5pSszguYuQ4Wpump"
   },
@@ -114,21 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=Hze6Evvs8Ux48LCas3FZfWTpVxDhGUxshUjLZNUkpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Hze6Evvs8Ux48LCas3FZfWTpVxDhGUxshUjLZNUkpump"
-  },
-  {
-   "symbol": "Anthropic",
-   "time": "01:05",
-   "status": "Scanner killed: liq $1.4K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=XJUuNxe9eUiqG4dAe2fu4sve7cRqDR4KbP2tkDqpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "XJUuNxe9eUiqG4dAe2fu4sve7cRqDR4KbP2tkDqpump"
   }
  ],
  "funnel": {
-  "seen": 45,
+  "seen": 42,
   "passed": 0,
   "kills": {
-   "liq $NK": 19,
+   "liq $NK": 21,
    "dropped: unknown to DexScreener": 2,
    "+N% in Nh": 2
   },
@@ -166,7 +166,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-30T04:06:17+08:00",
+ "updated_at": "2026-11-30T06:00:19+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
