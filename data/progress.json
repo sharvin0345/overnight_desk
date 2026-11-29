@@ -1,5 +1,5 @@
 {
- "updated": "Sun 29 Nov 14:51 MYT",
+ "updated": "Sun 29 Nov 14:56 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,15 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "BfzqSg",
+   "symbol": "4uz3gp",
+   "time": "14:54",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "4uz3gpfujKKwfGEDdjcTszeSXR1ySyd8XFn89jj2pump"
+  },
+  {
+   "symbol": "SpaceX",
    "time": "14:51",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -114,18 +122,10 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=92eqqNJADWMgeCWQr7msuzYV18gAuPSAkKnKSRefpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "92eqqNJADWMgeCWQr7msuzYV18gAuPSAkKnKSRefpump"
-  },
-  {
-   "symbol": "545ETZ",
-   "time": "07:07",
-   "status": "Scanner killed: dropped: unknown to DexScreener",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "545ETZwApVzT8ih4z1tmERGmibMCV1QDLxdEaG6gpump"
   }
  ],
  "funnel": {
-  "seen": 39,
+  "seen": 40,
   "passed": 3,
   "kills": {
    "liq $NK": 19,
@@ -161,7 +161,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 25,
   "tp_x": 2.0,
@@ -171,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-29T14:51:32+08:00",
+ "updated_at": "2026-11-29T14:56:44+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
