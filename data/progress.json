@@ -1,5 +1,5 @@
 {
- "updated": "Sun 29 Nov 21:05 MYT",
+ "updated": "Sun 29 Nov 23:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,31 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "sGiF6W",
+   "symbol": "28K8Yf",
+   "time": "23:03",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=28K8YfmuYqQxHqQGPowXucmPmKF8mVYbJaFKUz1Ypump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "28K8YfmuYqQxHqQGPowXucmPmKF8mVYbJaFKUz1Ypump"
+  },
+  {
+   "symbol": "5Fif6v",
+   "time": "23:03",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n&chainId=1399811149&r=savipww&source=share_link",
+   "address": "5Fif6veEGM3DKeh8WiE5FkafRHFYdchDfFJV8LHaXL7n"
+  },
+  {
+   "symbol": "9bXDJF",
+   "time": "22:07",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=9bXDJF3sv1MiwFEniR6EYS8iRDArYsTDmBXvKgabpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "9bXDJF3sv1MiwFEniR6EYS8iRDArYsTDmBXvKgabpump"
+  },
+  {
+   "symbol": "ABR",
    "time": "21:03",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -20,7 +44,7 @@
    "address": "sGiF6WKS7xUBPxqoqt2msBkZHpfN5ahuB7bvDHNpump"
   },
   {
-   "symbol": "dDiMMU",
+   "symbol": "Tribe",
    "time": "21:02",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -28,7 +52,7 @@
    "address": "dDiMMUjumLAioEtNuZXeWG2cuWVoBttt7baSf63pump"
   },
   {
-   "symbol": "x9rKy2",
+   "symbol": "GOTF",
    "time": "21:02",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -98,38 +122,13 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=9fFpPrPYeN4W1yNHzaKMYwVkWYcR7sEGzC2VKey7pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9fFpPrPYeN4W1yNHzaKMYwVkWYcR7sEGzC2VKey7pump"
-  },
-  {
-   "symbol": "COMM",
-   "time": "11:01",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=F4BLXve4ZW2x85WKqcALBt1K831azb3n1AAYTuMWpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "F4BLXve4ZW2x85WKqcALBt1K831azb3n1AAYTuMWpump"
-  },
-  {
-   "symbol": "$DOOM",
-   "time": "10:57",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=J4n8SpUYTmVsd3WSh3xSWJBPMtpL7MvP7FHpitYhpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "J4n8SpUYTmVsd3WSh3xSWJBPMtpL7MvP7FHpitYhpump"
-  },
-  {
-   "symbol": "Anthropic",
-   "time": "10:56",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=Dc8oBbhFSQW3GGap6hWyWoo8RHb8LZcZvXnp7tGipump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Dc8oBbhFSQW3GGap6hWyWoo8RHb8LZcZvXnp7tGipump"
   }
  ],
  "funnel": {
   "seen": 39,
   "passed": 1,
   "kills": {
-   "top N hold N%": 1,
-   "liq $NK": 14,
+   "liq $NK": 12,
    "dropped: unknown to DexScreener": 1,
    "+N% in Nh": 2
   },
@@ -169,7 +168,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-29T21:05:44+08:00",
+ "updated_at": "2026-11-29T23:05:27+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
