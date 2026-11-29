@@ -1,5 +1,5 @@
 {
- "updated": "Sun 29 Nov 11:03 MYT",
+ "updated": "Sun 29 Nov 12:08 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,7 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "Dbp91X",
+   "symbol": "Goat",
    "time": "11:02",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -20,7 +20,7 @@
    "address": "Dbp91XSEKoyPRgzUiZK83Lbo4scqb6Et2ShDh7aSpump"
   },
   {
-   "symbol": "9fFpPr",
+   "symbol": "$DOOM",
    "time": "11:02",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -54,8 +54,8 @@
   {
    "symbol": "FOMO",
    "time": "10:53",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.4K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=WnB57tKpnXVh4i3UgHRnCzokBcy5Su8jd4f7wGypump&chainId=1399811149&r=savipww&source=share_link",
    "address": "WnB57tKpnXVh4i3UgHRnCzokBcy5Su8jd4f7wGypump"
   },
@@ -128,7 +128,7 @@
   "seen": 42,
   "passed": 3,
   "kills": {
-   "liq $NK": 18,
+   "liq $NK": 19,
    "+N% in Nh": 1,
    "top N hold N%": 1,
    "dropped: unknown to DexScreener": 1
@@ -171,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-29T11:03:53+08:00",
+ "updated_at": "2026-11-29T12:08:07+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
