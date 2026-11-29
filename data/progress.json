@@ -1,5 +1,5 @@
 {
- "updated": "Sun 29 Nov 17:59 MYT",
+ "updated": "Sun 29 Nov 20:03 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "MoonBoy",
+   "time": "18:00",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=RpZXCSjoVHm4kx9dHZKch85tUG4dA72pUkCHJrLpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "RpZXCSjoVHm4kx9dHZKch85tUG4dA72pUkCHJrLpump"
+  },
   {
    "symbol": "SI",
    "time": "16:03",
@@ -114,21 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=5kSb4SXkM96jvXm4RXc4KkuMMw4cQSKJHNkf9L9Hpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "5kSb4SXkM96jvXm4RXc4KkuMMw4cQSKJHNkf9L9Hpump"
-  },
-  {
-   "symbol": "PUBG2",
-   "time": "08:07",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=Eaf7JjKRPDFbW1SGMoaZu4NhWPUDzzgTgfY68hu1pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Eaf7JjKRPDFbW1SGMoaZu4NhWPUDzzgTgfY68hu1pump"
   }
  ],
  "funnel": {
-  "seen": 40,
+  "seen": 38,
   "passed": 1,
   "kills": {
-   "liq $NK": 16,
+   "liq $NK": 15,
    "+N% in Nh": 2,
    "top N hold N%": 1,
    "dropped: unknown to DexScreener": 1
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-11-29T17:59:26+08:00",
+ "updated_at": "2026-11-29T20:03:55+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
