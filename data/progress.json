@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 00:01 MYT",
+ "updated": "Tue 01 Dec 00:06 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,6 +12,14 @@
  "trades": [],
  "coins": [
   {
+   "symbol": "ANOMALY",
+   "time": "00:03",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=2VvXCY8Hhsm4ZBDKWWRzFWVouLCij5dLkY8xEcwMq6yE&chainId=1399811149&r=savipww&source=share_link",
+   "address": "2VvXCY8Hhsm4ZBDKWWRzFWVouLCij5dLkY8xEcwMq6yE"
+  },
+  {
    "symbol": "BUCKET",
    "time": "23:57",
    "status": "Waiting for the 10 min mark",
@@ -22,16 +30,16 @@
   {
    "symbol": "att",
    "time": "23:55",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=EHZHUkXRF1UEUbgGVMgTrzcicV9wrcvpbn3mKhKdpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "EHZHUkXRF1UEUbgGVMgTrzcicV9wrcvpbn3mKhKdpump"
   },
   {
    "symbol": "WETH",
    "time": "23:54",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=4XpBQ9BSfRgGvcREXXFUXaSW7RbSvSWz1fdMdw8mpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "4XpBQ9BSfRgGvcREXXFUXaSW7RbSvSWz1fdMdw8mpump"
   },
@@ -114,22 +122,13 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=BaEQbffArJdpwrRumdQVzqiGfVTxJL6s9F5wNTKupump&chainId=1399811149&r=savipww&source=share_link",
    "address": "BaEQbffArJdpwrRumdQVzqiGfVTxJL6s9F5wNTKupump"
-  },
-  {
-   "symbol": "GTAVI",
-   "time": "20:02",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=Gad29BjQmGvL3Ve6cd7YzJkxCgh7Vu6kV46rVw63pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Gad29BjQmGvL3Ve6cd7YzJkxCgh7Vu6kV46rVw63pump"
   }
  ],
  "funnel": {
-  "seen": 46,
+  "seen": 47,
   "passed": 1,
   "kills": {
-   "dropped: unknown to DexScreener": 1,
-   "liq $NK": 31,
+   "liq $NK": 33,
    "top N hold N%": 1
   },
   "refusals": {}
@@ -166,7 +165,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T00:01:41+08:00",
+ "updated_at": "2026-12-01T00:06:47+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 120.29,
  "cash_usd": 120.29
