@@ -1,15 +1,38 @@
 {
- "updated": "Tue 01 Dec 02:16 MYT",
+ "updated": "Tue 01 Dec 02:22 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-11-30",
- "balance": "$117.17",
- "cash": "$117.17",
- "pnl_pct": -2.6,
- "pnl_pct_label": "-2.60%",
- "positions": [],
+ "balance": "$116.88",
+ "cash": "$103.11",
+ "pnl_pct": -2.83,
+ "pnl_pct_label": "-2.83%",
+ "positions": [
+  {
+   "symbol": "Build",
+   "size": "$14.06",
+   "entry": "5.3204082e-05",
+   "now": "5.214e-05",
+   "pnl_pct": -2.0,
+   "stop": "4.5223469e-05",
+   "tp": "7.9806122e-05",
+   "tp_done": false,
+   "trail": false,
+   "link": "https://fomo.family/coin?address=Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump&chainId=1399811149&r=savipww&source=share_link"
+  }
+ ],
  "trades": [
+  {
+   "symbol": "Build",
+   "time": "02:22",
+   "size": "$14.06",
+   "state": "open",
+   "pnl": null,
+   "pnl_pct": null,
+   "reason": null,
+   "link": "https://fomo.family/coin?address=Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump&chainId=1399811149&r=savipww&source=share_link"
+  },
   {
    "symbol": "BENI",
    "time": "02:09",
@@ -23,7 +46,39 @@
  ],
  "coins": [
   {
-   "symbol": "D9fdwN",
+   "symbol": "Alon",
+   "time": "02:22",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump"
+  },
+  {
+   "symbol": "6sPeRd",
+   "time": "02:22",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=6sPeRdFf6S3w1bUjuG2BUQRPkxDeiy4GhPbkMfgHpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "6sPeRdFf6S3w1bUjuG2BUQRPkxDeiy4GhPbkMfgHpump"
+  },
+  {
+   "symbol": "GbWT3g",
+   "time": "02:21",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=GbWT3geuu6TzRPURf6Bwvrvmo3YDYfrsL7teCUURpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "GbWT3geuu6TzRPURf6Bwvrvmo3YDYfrsL7teCUURpump"
+  },
+  {
+   "symbol": "NAUGHTY",
+   "time": "02:19",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FnKChHPqZe1qjM5A4ad3KpcdiCacWKagukoGcxr6pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FnKChHPqZe1qjM5A4ad3KpcdiCacWKagukoGcxr6pump"
+  },
+  {
+   "symbol": "...",
    "time": "02:16",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -31,7 +86,7 @@
    "address": "D9fdwNa9CKdkB66qM5DdCNaHpHWoSDErELzW3oRTpump"
   },
   {
-   "symbol": "6oNyWZ",
+   "symbol": "SHORT",
    "time": "02:16",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -39,7 +94,7 @@
    "address": "6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump"
   },
   {
-   "symbol": "DY7Dnw",
+   "symbol": "$MFRG",
    "time": "02:15",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -57,16 +112,16 @@
   {
    "symbol": "Build",
    "time": "02:11",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Bought",
+   "verdict": "bought",
    "link": "https://fomo.family/coin?address=Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump"
   },
   {
    "symbol": "please",
    "time": "02:10",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.1K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=Caen6PBHxMPuBQYYWq6c34pd7tZoyNXa6zbLJTwwpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Caen6PBHxMPuBQYYWq6c34pd7tZoyNXa6zbLJTwwpump"
   },
@@ -101,45 +156,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=6ebm77RDk3Z19jXMah8WCsGR78drsJVFRFipQxwQpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6ebm77RDk3Z19jXMah8WCsGR78drsJVFRFipQxwQpump"
-  },
-  {
-   "symbol": "candlecat",
-   "time": "01:53",
-   "status": "Scanner killed: liq $1.4K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=BjaK5wvRncP9MeDesWMtC5bz9qbC3DRf13hnKy5Kpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "BjaK5wvRncP9MeDesWMtC5bz9qbC3DRf13hnKy5Kpump"
-  },
-  {
-   "symbol": "AI",
-   "time": "01:53",
-   "status": "Analyst refused: insiders hold 81%",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump"
-  },
-  {
-   "symbol": "COOKED",
-   "time": "01:52",
-   "status": "Scanner killed: holders leaving -1% in 10m",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "EnvfXWLDrtc1G9AeVSb4Pbs8rUuxK5fu2wQEEDzYpump"
-  },
-  {
-   "symbol": "🦝",
-   "time": "01:51",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=EURnbz1wNDQJnZrmwcmq4u93Y1YpatgQQGJapUFApump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "EURnbz1wNDQJnZrmwcmq4u93Y1YpatgQQGJapUFApump"
   }
  ],
  "funnel": {
-  "seen": 127,
-  "passed": 10,
+  "seen": 131,
+  "passed": 11,
   "kills": {
-   "liq $NK": 74,
+   "liq $NK": 75,
    "top N hold N%": 8,
    "dropped: unknown to DexScreener": 8,
    "holders leaving -N% in Nm": 2,
@@ -189,8 +212,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T02:16:29+08:00",
+ "updated_at": "2026-12-01T02:22:52+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 117.17,
- "cash_usd": 117.17
+ "balance_usd": 116.88,
+ "cash_usd": 103.11
 }
