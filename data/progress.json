@@ -1,36 +1,23 @@
 {
- "updated": "Tue 01 Dec 02:22 MYT",
+ "updated": "Tue 01 Dec 02:27 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-11-30",
- "balance": "$116.88",
- "cash": "$103.11",
- "pnl_pct": -2.83,
- "pnl_pct_label": "-2.83%",
- "positions": [
-  {
-   "symbol": "Build",
-   "size": "$14.06",
-   "entry": "5.3204082e-05",
-   "now": "5.214e-05",
-   "pnl_pct": -2.0,
-   "stop": "4.5223469e-05",
-   "tp": "7.9806122e-05",
-   "tp_done": false,
-   "trail": false,
-   "link": "https://fomo.family/coin?address=Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump&chainId=1399811149&r=savipww&source=share_link"
-  }
- ],
+ "balance": "$114.15",
+ "cash": "$114.15",
+ "pnl_pct": -5.11,
+ "pnl_pct_label": "-5.11%",
+ "positions": [],
  "trades": [
   {
    "symbol": "Build",
    "time": "02:22",
    "size": "$14.06",
-   "state": "open",
-   "pnl": null,
-   "pnl_pct": null,
-   "reason": null,
+   "state": "closed",
+   "pnl": "-$3.02",
+   "pnl_pct": -21.5,
+   "reason": "stop",
    "link": "https://fomo.family/coin?address=Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump&chainId=1399811149&r=savipww&source=share_link"
   },
   {
@@ -46,6 +33,30 @@
  ],
  "coins": [
   {
+   "symbol": "GT8rZK",
+   "time": "02:26",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=GT8rZKrYFvF5W4uYqRbP8uHPT9FYvHUQ7rRPqKNzpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "GT8rZKrYFvF5W4uYqRbP8uHPT9FYvHUQ7rRPqKNzpump"
+  },
+  {
+   "symbol": "RSI",
+   "time": "02:24",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=9vCWZrS3jZrZPdDro3RFZvJnix8aT8c4M6HMjWSapump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "9vCWZrS3jZrZPdDro3RFZvJnix8aT8c4M6HMjWSapump"
+  },
+  {
+   "symbol": "JDood",
+   "time": "02:22",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "EJqVcb5oNfpE7LRjGVXuR9TGb58KEXBoN6gGN6WFpump"
+  },
+  {
    "symbol": "Alon",
    "time": "02:22",
    "status": "Waiting for the 10 min mark",
@@ -54,7 +65,7 @@
    "address": "AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump"
   },
   {
-   "symbol": "6sPeRd",
+   "symbol": "GROKTIMUS",
    "time": "02:22",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -62,7 +73,7 @@
    "address": "6sPeRdFf6S3w1bUjuG2BUQRPkxDeiy4GhPbkMfgHpump"
   },
   {
-   "symbol": "GbWT3g",
+   "symbol": "SCRVAN",
    "time": "02:21",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -80,24 +91,24 @@
   {
    "symbol": "...",
    "time": "02:16",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 88%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=D9fdwNa9CKdkB66qM5DdCNaHpHWoSDErELzW3oRTpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "D9fdwNa9CKdkB66qM5DdCNaHpHWoSDErELzW3oRTpump"
   },
   {
    "symbol": "SHORT",
    "time": "02:16",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.5K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6oNyWZ2t3vb7yeHyiGVPMJZboH6qSBmiPYc6tNPqpump"
   },
   {
    "symbol": "$MFRG",
    "time": "02:15",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=DY7DnwnoaYf8vJYCAV7TNhhMBaFoEu7TYwQisCY9pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "DY7DnwnoaYf8vJYCAV7TNhhMBaFoEu7TYwQisCY9pump"
   },
@@ -112,7 +123,7 @@
   {
    "symbol": "Build",
    "time": "02:11",
-   "status": "Bought",
+   "status": "Bought, then stop -3.02",
    "verdict": "bought",
    "link": "https://fomo.family/coin?address=Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump"
@@ -132,38 +143,14 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ&chainId=1399811149&r=savipww&source=share_link",
    "address": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ"
-  },
-  {
-   "symbol": "GPU",
-   "time": "02:00",
-   "status": "Analyst refused: insiders hold 34%",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=AtcTj3NQkrMgbadTE4mPcUZa7Bn6uU7ACnShkTKypump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "AtcTj3NQkrMgbadTE4mPcUZa7Bn6uU7ACnShkTKypump"
-  },
-  {
-   "symbol": "Fortnite2",
-   "time": "01:57",
-   "status": "Scanner killed: liq $0.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=4E1XTsd96teDwRnCEN4f6gSQS14uaxHeL8B3xcgmpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "4E1XTsd96teDwRnCEN4f6gSQS14uaxHeL8B3xcgmpump"
-  },
-  {
-   "symbol": "USAID",
-   "time": "01:53",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6ebm77RDk3Z19jXMah8WCsGR78drsJVFRFipQxwQpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6ebm77RDk3Z19jXMah8WCsGR78drsJVFRFipQxwQpump"
   }
  ],
  "funnel": {
-  "seen": 131,
+  "seen": 134,
   "passed": 11,
   "kills": {
-   "liq $NK": 75,
-   "top N hold N%": 8,
+   "liq $NK": 77,
+   "top N hold N%": 9,
    "dropped: unknown to DexScreener": 8,
    "holders leaving -N% in Nm": 2,
    "+N% in Nh": 5,
@@ -212,8 +199,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T02:22:52+08:00",
+ "updated_at": "2026-12-01T02:27:56+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 116.88,
- "cash_usd": 103.11
+ "balance_usd": 114.15,
+ "cash_usd": 114.15
 }
