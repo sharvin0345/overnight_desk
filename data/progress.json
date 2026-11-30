@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 04:05 MYT",
+ "updated": "Tue 01 Dec 05:09 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -32,6 +32,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "6nMNMs",
+   "time": "05:05",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=6nMNMsuUrbBLkVquDHD83U8pPAuGHYz4zQVAbn5pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "6nMNMsuUrbBLkVquDHD83U8pPAuGHYz4zQVAbn5pump"
+  },
   {
    "symbol": "6TiDmf",
    "time": "03:00",
@@ -135,21 +143,13 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=DEZHk9qGWNY1N5r66en6Ved2djWSVaQPtu52MJGMpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "DEZHk9qGWNY1N5r66en6Ved2djWSVaQPtu52MJGMpump"
-  },
-  {
-   "symbol": "Build",
-   "time": "02:11",
-   "status": "Bought, then stop -3.02",
-   "verdict": "bought",
-   "link": "https://fomo.family/coin?address=Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Ee6q3r2fbEoP2VN8ZuuEQjsFfCbPaeZtGJKHh7Ropump"
   }
  ],
  "funnel": {
   "seen": 125,
   "passed": 12,
   "kills": {
-   "liq $NK": 74,
+   "liq $NK": 73,
    "top N hold N%": 10,
    "dropped: unknown to DexScreener": 9,
    "holders leaving -N% in Nm": 2,
@@ -200,7 +200,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T04:05:52+08:00",
+ "updated_at": "2026-12-01T05:09:14+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 114.15,
  "cash_usd": 114.15
