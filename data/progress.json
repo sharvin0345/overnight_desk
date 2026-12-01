@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 18:12 MYT",
+ "updated": "Tue 01 Dec 20:06 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -43,10 +43,10 @@
  ],
  "coins": [
   {
-   "symbol": "JBeB5M",
+   "symbol": "Phoenix",
    "time": "18:09",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $4.6K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg&chainId=1399811149&r=savipww&source=share_link",
    "address": "JBeB5MA17mdfrGstYDyj4LNXXvLBQ4jkLmknGuY3Bjqg"
   },
@@ -156,13 +156,13 @@
   }
  ],
  "funnel": {
-  "seen": 154,
+  "seen": 148,
   "passed": 14,
   "kills": {
-   "top N hold N%": 14,
-   "liq $NK": 89,
+   "liq $NK": 90,
    "dropped: unknown to DexScreener": 11,
    "holders leaving -N% in Nm": 3,
+   "top N hold N%": 13,
    "+N% in Nh": 7,
    "copycat of SI": 1,
    "copycat of OHSHIT": 2
@@ -201,7 +201,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -211,7 +211,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T18:12:22+08:00",
+ "updated_at": "2026-12-01T20:06:26+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
