@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 08:00 MYT",
+ "updated": "Tue 01 Dec 08:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -33,7 +33,15 @@
  ],
  "coins": [
   {
-   "symbol": "Ad7GTG",
+   "symbol": "EBwiom",
+   "time": "08:05",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw&chainId=1399811149&r=savipww&source=share_link",
+   "address": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw"
+  },
+  {
+   "symbol": "Microsoft",
    "time": "07:57",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -135,18 +143,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=6sPeRdFf6S3w1bUjuG2BUQRPkxDeiy4GhPbkMfgHpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6sPeRdFf6S3w1bUjuG2BUQRPkxDeiy4GhPbkMfgHpump"
-  },
-  {
-   "symbol": "SCRVAN",
-   "time": "02:21",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=GbWT3geuu6TzRPURf6Bwvrvmo3YDYfrsL7teCUURpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "GbWT3geuu6TzRPURf6Bwvrvmo3YDYfrsL7teCUURpump"
   }
  ],
  "funnel": {
-  "seen": 127,
+  "seen": 128,
   "passed": 11,
   "kills": {
    "liq $NK": 74,
@@ -190,7 +190,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -200,7 +200,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T08:00:19+08:00",
+ "updated_at": "2026-12-01T08:05:47+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 114.15,
  "cash_usd": 114.15
