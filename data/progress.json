@@ -1,36 +1,23 @@
 {
- "updated": "Tue 01 Dec 09:01 MYT",
+ "updated": "Tue 01 Dec 09:38 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-12-01",
- "balance": "$116.45",
- "cash": "$107.30",
- "pnl_pct": 2.02,
- "pnl_pct_label": "+2.02%",
- "positions": [
-  {
-   "symbol": "SNGGLE",
-   "size": "$6.85",
-   "entry": "3.2867347e-05",
-   "now": "4.394e-05",
-   "pnl_pct": 33.7,
-   "stop": "2.7937245e-05",
-   "tp": "4.930102e-05",
-   "tp_done": false,
-   "trail": true,
-   "link": "https://fomo.family/coin?address=6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump&chainId=1399811149&r=savipww&source=share_link"
-  }
- ],
+ "balance": "$107.58",
+ "cash": "$107.58",
+ "pnl_pct": -5.75,
+ "pnl_pct_label": "-5.75%",
+ "positions": [],
  "trades": [
   {
    "symbol": "SNGGLE",
    "time": "08:09",
    "size": "$6.85",
-   "state": "open",
-   "pnl": null,
-   "pnl_pct": null,
-   "reason": null,
+   "state": "closed",
+   "pnl": "-$6.56",
+   "pnl_pct": -95.8,
+   "reason": "stop",
    "link": "https://fomo.family/coin?address=6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump&chainId=1399811149&r=savipww&source=share_link"
   },
   {
@@ -58,32 +45,32 @@
   {
    "symbol": "Spiderman",
    "time": "08:09",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $2.2K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=EDBJYiGtwjLNQ4T9HH5MKmnCQjxVfFZszYLy6RfUpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "EDBJYiGtwjLNQ4T9HH5MKmnCQjxVfFZszYLy6RfUpump"
   },
   {
    "symbol": "STARNET",
    "time": "08:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "BsBkEUFxcrtNQELaG9WRdf9b3a7cjzQkC8f5rfm4pump"
   },
   {
    "symbol": "wind",
    "time": "08:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=G21QYUdwWC9QAQGQM1rqFsMBVkC5n8n9Ca79yHfspump&chainId=1399811149&r=savipww&source=share_link",
    "address": "G21QYUdwWC9QAQGQM1rqFsMBVkC5n8n9Ca79yHfspump"
   },
   {
    "symbol": "Hamunigiri",
    "time": "08:05",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $9.2K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw&chainId=1399811149&r=savipww&source=share_link",
    "address": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw"
   },
@@ -98,7 +85,7 @@
   {
    "symbol": "SNGGLE",
    "time": "07:57",
-   "status": "Bought",
+   "status": "Bought, then stop -6.56",
    "verdict": "bought",
    "link": "https://fomo.family/coin?address=6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump"
@@ -169,10 +156,10 @@
   }
  ],
  "funnel": {
-  "seen": 131,
+  "seen": 129,
   "passed": 12,
   "kills": {
-   "liq $NK": 74,
+   "liq $NK": 78,
    "top N hold N%": 11,
    "dropped: unknown to DexScreener": 9,
    "holders leaving -N% in Nm": 2,
@@ -223,8 +210,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T09:01:42+08:00",
+ "updated_at": "2026-12-01T09:38:36+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 116.45,
- "cash_usd": 107.3
+ "balance_usd": 107.58,
+ "cash_usd": 107.58
 }
