@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 12:08 MYT",
+ "updated": "Tue 01 Dec 14:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -43,10 +43,10 @@
  ],
  "coins": [
   {
-   "symbol": "7cvxx7",
+   "symbol": "FIGHT",
    "time": "12:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.4K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7cvxx7DZaQrxU2xuK6J9YS7FDrePom3tvJd1qSgupump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7cvxx7DZaQrxU2xuK6J9YS7FDrePom3tvJd1qSgupump"
   },
@@ -156,10 +156,10 @@
   }
  ],
  "funnel": {
-  "seen": 137,
+  "seen": 135,
   "passed": 14,
   "kills": {
-   "liq $NK": 79,
+   "liq $NK": 78,
    "top N hold N%": 12,
    "dropped: unknown to DexScreener": 10,
    "holders leaving -N% in Nm": 2,
@@ -211,7 +211,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T12:08:04+08:00",
+ "updated_at": "2026-12-01T14:05:15+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
