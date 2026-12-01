@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 15:30 MYT",
+ "updated": "Tue 01 Dec 15:36 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -93,8 +93,8 @@
   {
    "symbol": "PORKI",
    "time": "15:20",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=3bBWM3A7zsxTZMcJb9iPQhdayua6gdMwSnhV3CjSpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "3bBWM3A7zsxTZMcJb9iPQhdayua6gdMwSnhV3CjSpump"
   },
@@ -159,7 +159,7 @@
   "seen": 151,
   "passed": 14,
   "kills": {
-   "liq $NK": 85,
+   "liq $NK": 86,
    "top N hold N%": 12,
    "dropped: unknown to DexScreener": 10,
    "holders leaving -N% in Nm": 2,
@@ -201,7 +201,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -211,7 +211,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T15:30:33+08:00",
+ "updated_at": "2026-12-01T15:36:02+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
