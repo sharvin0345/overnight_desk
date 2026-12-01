@@ -1,5 +1,5 @@
 {
- "updated": "Wed 02 Dec 02:15 MYT",
+ "updated": "Wed 02 Dec 03:08 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,22 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "FNnvNj",
+   "time": "03:02",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FNnvNj2YSHQWHceunWYUfSuAaxt2udu8pFNLpdHupump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FNnvNj2YSHQWHceunWYUfSuAaxt2udu8pFNLpdHupump"
+  },
+  {
+   "symbol": "EVIL",
+   "time": "03:02",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=5UmdV6cefUXtNV1812TEEbA7kru74dM4d7UXoabgpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "5UmdV6cefUXtNV1812TEEbA7kru74dM4d7UXoabgpump"
+  },
   {
    "symbol": "fomo",
    "time": "01:04",
@@ -106,36 +122,20 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=3bBWM3A7zsxTZMcJb9iPQhdayua6gdMwSnhV3CjSpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "3bBWM3A7zsxTZMcJb9iPQhdayua6gdMwSnhV3CjSpump"
-  },
-  {
-   "symbol": "FOLD",
-   "time": "15:19",
-   "status": "Scanner killed: liq $1.4K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=BS2LxosZgBdNgfSD6UVBXWPQR2FJbuad5BuqD4impump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "BS2LxosZgBdNgfSD6UVBXWPQR2FJbuad5BuqD4impump"
-  },
-  {
-   "symbol": "SODF",
-   "time": "15:16",
-   "status": "Scanner killed: +466% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=D45pNGjQP4FB4fqzsPC6fmq84m1uXU2Uo8sTrFs6pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "D45pNGjQP4FB4fqzsPC6fmq84m1uXU2Uo8sTrFs6pump"
   }
  ],
  "funnel": {
-  "seen": 58,
-  "passed": 5,
+  "seen": 48,
+  "passed": 3,
   "kills": {
-   "liq $NK": 38,
-   "top N hold N%": 7,
    "dropped: unknown to DexScreener": 3,
+   "liq $NK": 29,
+   "top N hold N%": 5,
    "+N% in Nh": 2,
    "holders leaving -N% in Nm": 1
   },
   "refusals": {
-   "dev sold": 2,
+   "dev sold": 1,
    "dev rugged 1 before": 1
   }
  },
@@ -171,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-02T02:15:24+08:00",
+ "updated_at": "2026-12-02T03:08:58+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
