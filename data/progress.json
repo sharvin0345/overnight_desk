@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 09:57 MYT",
+ "updated": "Tue 01 Dec 10:03 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -42,6 +42,30 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "DORM",
+   "time": "10:02",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Hg9mjxjZ2W5PMCe8LCJMcD4aEj3aRLKaAn8HkKHJCVkF&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Hg9mjxjZ2W5PMCe8LCJMcD4aEj3aRLKaAn8HkKHJCVkF"
+  },
+  {
+   "symbol": "PEGE",
+   "time": "09:57",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump"
+  },
+  {
+   "symbol": "GODF",
+   "time": "09:57",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=TSCGEePZnF6EDkrodQi8vwrya5xY5Vc5xAyWMqtpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "TSCGEePZnF6EDkrodQi8vwrya5xY5Vc5xAyWMqtpump"
+  },
   {
    "symbol": "NVIDIA",
    "time": "09:43",
@@ -129,34 +153,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=Ad7GTGaCTXGbL6cznA8s8EJ1VgY54Vs7kwcYEjpjpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Ad7GTGaCTXGbL6cznA8s8EJ1VgY54Vs7kwcYEjpjpump"
-  },
-  {
-   "symbol": "SNGGLE",
-   "time": "07:57",
-   "status": "Bought, then stop -6.56",
-   "verdict": "bought",
-   "link": "https://fomo.family/coin?address=6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump"
-  },
-  {
-   "symbol": "$hulk",
-   "time": "07:09",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=D3uV5u5Zq6VNwxLVoYfWtdQ2fGyN3dHDyDR3PYjapump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "D3uV5u5Zq6VNwxLVoYfWtdQ2fGyN3dHDyDR3PYjapump"
-  },
-  {
-   "symbol": "GINGO",
-   "time": "07:09",
-   "status": "Scanner killed: liq $0.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=H4aPQVq6EQppAxSnDm8PynSdhmxG9neKKfSMgMVApump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "H4aPQVq6EQppAxSnDm8PynSdhmxG9neKKfSMgMVApump"
   }
  ],
  "funnel": {
-  "seen": 135,
+  "seen": 138,
   "passed": 13,
   "kills": {
    "liq $NK": 81,
@@ -210,7 +210,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T09:57:16+08:00",
+ "updated_at": "2026-12-01T10:03:27+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
