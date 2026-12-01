@@ -1,5 +1,5 @@
 {
- "updated": "Wed 02 Dec 01:32 MYT",
+ "updated": "Wed 02 Dec 02:15 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,10 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "FQA7My",
+   "symbol": "fomo",
    "time": "01:04",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 31%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=FQA7MyKdMS2bvZPdiVotzmNEnusQ1cTbgrKEGN7oWSRg&chainId=1399811149&r=savipww&source=share_link",
    "address": "FQA7MyKdMS2bvZPdiVotzmNEnusQ1cTbgrKEGN7oWSRg"
   },
@@ -125,19 +125,16 @@
   }
  ],
  "funnel": {
-  "seen": 78,
-  "passed": 9,
+  "seen": 58,
+  "passed": 5,
   "kills": {
-   "+N% in Nh": 4,
-   "liq $NK": 49,
+   "liq $NK": 38,
    "top N hold N%": 7,
-   "dropped: unknown to DexScreener": 6,
-   "holders leaving -N% in Nm": 2
+   "dropped: unknown to DexScreener": 3,
+   "+N% in Nh": 2,
+   "holders leaving -N% in Nm": 1
   },
   "refusals": {
-   "score 65 < 70": 1,
-   "insiders hold 81%": 1,
-   "insiders hold 34%": 1,
    "dev sold": 2,
    "dev rugged 1 before": 1
   }
@@ -174,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-02T01:32:39+08:00",
+ "updated_at": "2026-12-02T02:15:24+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
