@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 09:38 MYT",
+ "updated": "Tue 01 Dec 09:43 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -42,6 +42,54 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "EbDVrX",
+   "time": "09:43",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=EbDVrXBruggjr4nLbu6b23zqtnmij7kceJKpAaKnpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "EbDVrXBruggjr4nLbu6b23zqtnmij7kceJKpAaKnpump"
+  },
+  {
+   "symbol": "6ayKVM",
+   "time": "09:43",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=6ayKVMKU1Rdv2X3omoxDR28d8m6XjNuioKm6vPyjpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "6ayKVMKU1Rdv2X3omoxDR28d8m6XjNuioKm6vPyjpump"
+  },
+  {
+   "symbol": "TARD",
+   "time": "09:41",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=zMhjWy3xLwL1zoS3fBMKGeEKKKR66gxDEHgHYsipump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "zMhjWy3xLwL1zoS3fBMKGeEKKKR66gxDEHgHYsipump"
+  },
+  {
+   "symbol": "monke",
+   "time": "09:40",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=EGvnaJCEEXjDWqHd9zrv3MeZAY3phjKU9WbVG9Sdpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "EGvnaJCEEXjDWqHd9zrv3MeZAY3phjKU9WbVG9Sdpump"
+  },
+  {
+   "symbol": "BLOOD",
+   "time": "09:38",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=BLoodmKsm8b7cJZT5KFUFdrP6Ui8tTobXnr8mPzVLife&chainId=1399811149&r=savipww&source=share_link",
+   "address": "BLoodmKsm8b7cJZT5KFUFdrP6Ui8tTobXnr8mPzVLife"
+  },
+  {
+   "symbol": "ANTiPv",
+   "time": "09:38",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=ANTiPvZ7BxzsddnaDNFbmjbCAjVSzF7wteqoHbeHVAMP&chainId=1399811149&r=savipww&source=share_link",
+   "address": "ANTiPvZ7BxzsddnaDNFbmjbCAjVSzF7wteqoHbeHVAMP"
+  },
   {
    "symbol": "Spiderman",
    "time": "08:09",
@@ -105,58 +153,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=H4aPQVq6EQppAxSnDm8PynSdhmxG9neKKfSMgMVApump&chainId=1399811149&r=savipww&source=share_link",
    "address": "H4aPQVq6EQppAxSnDm8PynSdhmxG9neKKfSMgMVApump"
-  },
-  {
-   "symbol": "NOTHING",
-   "time": "07:07",
-   "status": "Scanner killed: liq $8.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump"
-  },
-  {
-   "symbol": "Winston",
-   "time": "05:05",
-   "status": "Scanner killed: liq $1.4K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6nMNMsuUrbBLkVquDHD83U8pPAuGHYz4zQVAbn5pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6nMNMsuUrbBLkVquDHD83U8pPAuGHYz4zQVAbn5pump"
-  },
-  {
-   "symbol": "6TiDmf",
-   "time": "03:00",
-   "status": "Scanner killed: dropped: unknown to DexScreener",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6TiDmffP8fZ5dum6tGSjUDjxvP8d6xh3yWq6A8ZHpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6TiDmffP8fZ5dum6tGSjUDjxvP8d6xh3yWq6A8ZHpump"
-  },
-  {
-   "symbol": "PUMP",
-   "time": "02:29",
-   "status": "Scanner killed: liq $1.8K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=2z8vZD7FJQHvufEN5sLjzjYFvYF1ZarBwwzhVx8Jpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "2z8vZD7FJQHvufEN5sLjzjYFvYF1ZarBwwzhVx8Jpump"
-  },
-  {
-   "symbol": "TAP2SOL",
-   "time": "02:26",
-   "status": "Scanner killed: liq $9.6K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=GT8rZKrYFvF5W4uYqRbP8uHPT9FYvHUQ7rRPqKNzpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "GT8rZKrYFvF5W4uYqRbP8uHPT9FYvHUQ7rRPqKNzpump"
-  },
-  {
-   "symbol": "RSI",
-   "time": "02:24",
-   "status": "Analyst refused: dev sold",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=9vCWZrS3jZrZPdDro3RFZvJnix8aT8c4M6HMjWSapump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "9vCWZrS3jZrZPdDro3RFZvJnix8aT8c4M6HMjWSapump"
   }
  ],
  "funnel": {
-  "seen": 129,
+  "seen": 135,
   "passed": 12,
   "kills": {
    "liq $NK": 78,
@@ -210,7 +210,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T09:38:36+08:00",
+ "updated_at": "2026-12-01T09:43:41+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
