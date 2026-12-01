@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 14:47 MYT",
+ "updated": "Tue 01 Dec 15:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -42,6 +42,22 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "H1LHrj",
+   "time": "15:02",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=H1LHrjic6riE1ykeKoUb8morSjMYspTCvzhBof65pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "H1LHrjic6riE1ykeKoUb8morSjMYspTCvzhBof65pump"
+  },
+  {
+   "symbol": "GRINKEY",
+   "time": "15:01",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "kGFG69WgPVCxQPA6PZfg2LsBC7uFbBcjJNLqhc4pump"
+  },
   {
    "symbol": "TXmas",
    "time": "14:08",
@@ -137,26 +153,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=6ayKVMKU1Rdv2X3omoxDR28d8m6XjNuioKm6vPyjpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6ayKVMKU1Rdv2X3omoxDR28d8m6XjNuioKm6vPyjpump"
-  },
-  {
-   "symbol": "TARD",
-   "time": "09:41",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=zMhjWy3xLwL1zoS3fBMKGeEKKKR66gxDEHgHYsipump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "zMhjWy3xLwL1zoS3fBMKGeEKKKR66gxDEHgHYsipump"
-  },
-  {
-   "symbol": "monke",
-   "time": "09:40",
-   "status": "Scanner killed: liq $2.6K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=EGvnaJCEEXjDWqHd9zrv3MeZAY3phjKU9WbVG9Sdpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "EGvnaJCEEXjDWqHd9zrv3MeZAY3phjKU9WbVG9Sdpump"
   }
  ],
  "funnel": {
-  "seen": 137,
+  "seen": 139,
   "passed": 14,
   "kills": {
    "liq $NK": 80,
@@ -211,7 +211,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T14:47:14+08:00",
+ "updated_at": "2026-12-01T15:05:10+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
