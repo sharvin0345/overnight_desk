@@ -1,5 +1,5 @@
 {
- "updated": "Tue 01 Dec 09:43 MYT",
+ "updated": "Tue 01 Dec 09:57 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -43,42 +43,42 @@
  ],
  "coins": [
   {
-   "symbol": "EbDVrX",
+   "symbol": "NVIDIA",
    "time": "09:43",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst refused: dev sold",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=EbDVrXBruggjr4nLbu6b23zqtnmij7kceJKpAaKnpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "EbDVrXBruggjr4nLbu6b23zqtnmij7kceJKpAaKnpump"
   },
   {
-   "symbol": "6ayKVM",
+   "symbol": "GT$$$$$AA",
    "time": "09:43",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=6ayKVMKU1Rdv2X3omoxDR28d8m6XjNuioKm6vPyjpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6ayKVMKU1Rdv2X3omoxDR28d8m6XjNuioKm6vPyjpump"
   },
   {
    "symbol": "TARD",
    "time": "09:41",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=zMhjWy3xLwL1zoS3fBMKGeEKKKR66gxDEHgHYsipump&chainId=1399811149&r=savipww&source=share_link",
    "address": "zMhjWy3xLwL1zoS3fBMKGeEKKKR66gxDEHgHYsipump"
   },
   {
    "symbol": "monke",
    "time": "09:40",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $2.6K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=EGvnaJCEEXjDWqHd9zrv3MeZAY3phjKU9WbVG9Sdpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "EGvnaJCEEXjDWqHd9zrv3MeZAY3phjKU9WbVG9Sdpump"
   },
   {
    "symbol": "BLOOD",
    "time": "09:38",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 82%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=BLoodmKsm8b7cJZT5KFUFdrP6Ui8tTobXnr8mPzVLife&chainId=1399811149&r=savipww&source=share_link",
    "address": "BLoodmKsm8b7cJZT5KFUFdrP6Ui8tTobXnr8mPzVLife"
   },
@@ -157,10 +157,10 @@
  ],
  "funnel": {
   "seen": 135,
-  "passed": 12,
+  "passed": 13,
   "kills": {
-   "liq $NK": 78,
-   "top N hold N%": 11,
+   "liq $NK": 81,
+   "top N hold N%": 12,
    "dropped: unknown to DexScreener": 9,
    "holders leaving -N% in Nm": 2,
    "+N% in Nh": 5,
@@ -175,7 +175,7 @@
    "score 65 < 70": 1,
    "insiders hold 81%": 1,
    "insiders hold 34%": 1,
-   "dev sold": 1
+   "dev sold": 2
   }
  },
  "bots": [
@@ -210,7 +210,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-01T09:43:41+08:00",
+ "updated_at": "2026-12-01T09:57:16+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
