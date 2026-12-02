@@ -1,5 +1,5 @@
 {
- "updated": "Wed 02 Dec 14:09 MYT",
+ "updated": "Wed 02 Dec 16:01 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,18 +12,26 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "6n7BpL",
-   "time": "14:09",
+   "symbol": "Goonberg",
+   "time": "14:53",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump"
+  },
+  {
+   "symbol": "LBONNIE",
+   "time": "14:09",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=6n7BpLmqZaN6eu7SUyg2JZQvSrGXzfgzqBj6iTRCpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6n7BpLmqZaN6eu7SUyg2JZQvSrGXzfgzqBj6iTRCpump"
   },
   {
    "symbol": "UODF",
    "time": "14:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.7K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=ti6587ruA2LAtxW37kNqvyrGfmDYDyqzYn72Et2pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "ti6587ruA2LAtxW37kNqvyrGfmDYDyqzYn72Et2pump"
   },
@@ -114,25 +122,17 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=BbSvse8v2QD5L1FA4hwNjzUuzR35f88cn182q6H6pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "BbSvse8v2QD5L1FA4hwNjzUuzR35f88cn182q6H6pump"
-  },
-  {
-   "symbol": "BUFFETT",
-   "time": "07:07",
-   "status": "Scanner killed: +1475% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "GeGrjnLfeHs5snvTRrVZMcHjtKbceiZ5iLa2m8Uvpump"
   }
  ],
  "funnel": {
-  "seen": 44,
+  "seen": 30,
   "passed": 0,
   "kills": {
-   "liq $NK": 23,
-   "+N% in Nh": 3,
    "top N hold N%": 4,
    "dropped: unknown to DexScreener": 3,
-   "holders leaving -N% in Nm": 1
+   "liq $NK": 14,
+   "holders leaving -N% in Nm": 1,
+   "+N% in Nh": 2
   },
   "refusals": {}
  },
@@ -158,7 +158,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -168,7 +168,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-02T14:09:55+08:00",
+ "updated_at": "2026-12-02T16:01:31+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
