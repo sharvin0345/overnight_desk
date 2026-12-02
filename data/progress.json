@@ -1,5 +1,5 @@
 {
- "updated": "Wed 02 Dec 23:27 MYT",
+ "updated": "Wed 02 Dec 23:32 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,39 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "7vmLpZ",
+   "symbol": "BQQ1uT",
+   "time": "23:31",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=BQQ1uTvMVEDgLszArdqR9KrJyA61F7cV4NLBKbnUpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "BQQ1uTvMVEDgLszArdqR9KrJyA61F7cV4NLBKbnUpump"
+  },
+  {
+   "symbol": "JACKET",
+   "time": "23:30",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=DkA5CGiXTN1ehHM7Gizo3WLPSQwbe4vwAN3ieqeEpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "DkA5CGiXTN1ehHM7Gizo3WLPSQwbe4vwAN3ieqeEpump"
+  },
+  {
+   "symbol": "Grok AI",
+   "time": "23:29",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=EmEznNj1ceTeeYfJm4fMDM5WEvTuy6n9TA5Co38ppump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "EmEznNj1ceTeeYfJm4fMDM5WEvTuy6n9TA5Co38ppump"
+  },
+  {
+   "symbol": "SQUIDCAT",
+   "time": "23:28",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=AfMS1aBuNSr48VYkepQ3w5PmoMhQfa28zdgS3PGpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "AfMS1aBuNSr48VYkepQ3w5PmoMhQfa28zdgS3PGpump"
+  },
+  {
+   "symbol": "AICOIN",
    "time": "23:26",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -30,8 +62,8 @@
   {
    "symbol": "USELESS",
    "time": "23:18",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $2.3K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump&chainId=1399811149&r=savipww&source=share_link",
    "address": "4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump"
   },
@@ -90,46 +122,14 @@
    "verdict": "pass",
    "link": "https://fomo.family/coin?address=7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump"
-  },
-  {
-   "symbol": "EDITOOR",
-   "time": "19:00",
-   "status": "Scanner killed: liq $2.6K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump"
-  },
-  {
-   "symbol": "WBR",
-   "time": "17:08",
-   "status": "Scanner killed: +10293% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=dKM2L5NWoNCoBueknCeXgKGnSxpWu1DXEdpW5Sgpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "dKM2L5NWoNCoBueknCeXgKGnSxpWu1DXEdpW5Sgpump"
-  },
-  {
-   "symbol": "VIDA",
-   "time": "16:17",
-   "status": "Scanner killed: +2527527% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "qLqDwUwViL7sM9BrGw4dbfEP6Np8FqBgaU3sKUupump"
-  },
-  {
-   "symbol": "EMBER",
-   "time": "16:15",
-   "status": "Scanner killed: liq $9.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump"
   }
  ],
  "funnel": {
-  "seen": 40,
+  "seen": 44,
   "passed": 1,
   "kills": {
    "top N hold N%": 3,
-   "liq $NK": 19,
+   "liq $NK": 20,
    "dropped: unknown to DexScreener": 2,
    "+N% in Nh": 4
   },
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-02T23:27:53+08:00",
+ "updated_at": "2026-12-02T23:32:58+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
