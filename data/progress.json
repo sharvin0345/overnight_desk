@@ -1,5 +1,5 @@
 {
- "updated": "Wed 02 Dec 23:04 MYT",
+ "updated": "Wed 02 Dec 23:22 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,18 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "ECxR5S",
-   "time": "23:00",
+   "symbol": "USELESS",
+   "time": "23:18",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump"
+  },
+  {
+   "symbol": "$Solana ",
+   "time": "23:00",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=ECxR5SfBRAYykH9wfyd9hGWMhPrhDwm85TapYB7hpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "ECxR5SfBRAYykH9wfyd9hGWMhPrhDwm85TapYB7hpump"
   },
@@ -114,22 +122,14 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=6n7BpLmqZaN6eu7SUyg2JZQvSrGXzfgzqBj6iTRCpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6n7BpLmqZaN6eu7SUyg2JZQvSrGXzfgzqBj6iTRCpump"
-  },
-  {
-   "symbol": "UODF",
-   "time": "14:07",
-   "status": "Scanner killed: liq $1.7K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=ti6587ruA2LAtxW37kNqvyrGfmDYDyqzYn72Et2pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "ti6587ruA2LAtxW37kNqvyrGfmDYDyqzYn72Et2pump"
   }
  ],
  "funnel": {
-  "seen": 37,
+  "seen": 38,
   "passed": 1,
   "kills": {
    "top N hold N%": 3,
-   "liq $NK": 18,
+   "liq $NK": 19,
    "dropped: unknown to DexScreener": 2,
    "+N% in Nh": 4
   },
@@ -140,7 +140,7 @@
  "bots": [
   {
    "name": "Scanner",
-   "state": "stale"
+   "state": "ok"
   },
   {
    "name": "Analyst",
@@ -159,7 +159,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-02T23:04:27+08:00",
+ "updated_at": "2026-12-02T23:22:48+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
