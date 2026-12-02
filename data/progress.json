@@ -1,5 +1,5 @@
 {
- "updated": "Thu 03 Dec 03:05 MYT",
+ "updated": "Thu 03 Dec 05:00 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -128,7 +128,7 @@
   "seen": 50,
   "passed": 2,
   "kills": {
-   "liq $NK": 28,
+   "liq $NK": 26,
    "dropped: unknown to DexScreener": 2,
    "top N hold N%": 3,
    "+N% in Nh": 6,
@@ -161,7 +161,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -171,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-03T03:05:38+08:00",
+ "updated_at": "2026-12-03T05:00:42+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
