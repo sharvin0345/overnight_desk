@@ -1,5 +1,5 @@
 {
- "updated": "Thu 03 Dec 02:07 MYT",
+ "updated": "Thu 03 Dec 03:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,22 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "damnian",
+   "time": "02:09",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump"
+  },
+  {
+   "symbol": "Warren",
+   "time": "02:08",
+   "status": "Scanner killed: +15904% in 1h",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=3L2oWkSGAiA7pG52cHw1aFfuGSxoiHRRfuSsEr1Vpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "3L2oWkSGAiA7pG52cHw1aFfuGSxoiHRRfuSsEr1Vpump"
+  },
   {
    "symbol": "HMo5Fi",
    "time": "01:05",
@@ -106,32 +122,16 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=7vmLpZc1rLAca8res1912d5JBjUbwj3YtLycf1PTVUHi&chainId=1399811149&r=savipww&source=share_link",
    "address": "7vmLpZc1rLAca8res1912d5JBjUbwj3YtLycf1PTVUHi"
-  },
-  {
-   "symbol": "S1",
-   "time": "23:23",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=BaoxvWiVY3cxygFcgRZXndavYAMK8JQioUT7KEzPpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "BaoxvWiVY3cxygFcgRZXndavYAMK8JQioUT7KEzPpump"
-  },
-  {
-   "symbol": "USELESS",
-   "time": "23:18",
-   "status": "Scanner killed: liq $2.3K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "4qTVHoKVgG94mtMADGFW9Rx2v2n7wHgSmyHLK2Wppump"
   }
  ],
  "funnel": {
   "seen": 50,
   "passed": 2,
   "kills": {
-   "liq $NK": 27,
+   "liq $NK": 28,
    "dropped: unknown to DexScreener": 2,
    "top N hold N%": 3,
-   "+N% in Nh": 5,
+   "+N% in Nh": 6,
    "copycat of BUFFETT": 1
   },
   "refusals": {
@@ -161,7 +161,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -171,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-03T02:07:28+08:00",
+ "updated_at": "2026-12-03T03:05:38+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
