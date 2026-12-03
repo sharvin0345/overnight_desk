@@ -1,5 +1,5 @@
 {
- "updated": "Thu 03 Dec 16:07 MYT",
+ "updated": "Thu 03 Dec 17:11 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "HERMES",
+   "time": "17:06",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=eBMbCr7BaU2kSV7Y95R6ayVhvycLSLRqKvUamGepump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "eBMbCr7BaU2kSV7Y95R6ayVhvycLSLRqKvUamGepump"
+  },
   {
    "symbol": "GTA6 Coin",
    "time": "10:02",
@@ -114,22 +122,14 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=7y5BgWd7jMQKBSyc6XPQH31GE5UagcLvdMpfHUbgpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7y5BgWd7jMQKBSyc6XPQH31GE5UagcLvdMpfHUbgpump"
-  },
-  {
-   "symbol": "damnian",
-   "time": "02:09",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Fma58dkuxGF2t21qX3GvorD4XadXrL99MSMWBBkipump"
   }
  ],
  "funnel": {
-  "seen": 40,
+  "seen": 38,
   "passed": 2,
   "kills": {
-   "liq $NK": 25,
-   "+N% in Nh": 4,
+   "+N% in Nh": 3,
+   "liq $NK": 24,
    "top N hold N%": 4,
    "copycat of BUFFETT": 2
   },
@@ -170,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-03T16:07:39+08:00",
+ "updated_at": "2026-12-03T17:11:38+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
