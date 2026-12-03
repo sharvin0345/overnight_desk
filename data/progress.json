@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 01:37 MYT",
+ "updated": "Fri 04 Dec 01:42 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "pipeCoin",
+   "time": "01:39",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=ApUTzEoXZdUKmkBHRcR9jR8o2jk1nPeVPxb2tY9Tpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "ApUTzEoXZdUKmkBHRcR9jR8o2jk1nPeVPxb2tY9Tpump"
+  },
   {
    "symbol": "SQI",
    "time": "01:37",
@@ -114,18 +122,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=47zcMbPxZJXwqMCKmJHRJG9NoT6h9Q6e7o6p7ooupump&chainId=1399811149&r=savipww&source=share_link",
    "address": "47zcMbPxZJXwqMCKmJHRJG9NoT6h9Q6e7o6p7ooupump"
-  },
-  {
-   "symbol": "Samsung",
-   "time": "21:43",
-   "status": "Scanner killed: top 10 hold 65%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "e5ZLydt8SXJBic3EVVkWxa2vh9Su6vc2dnJU61jpump"
   }
  ],
  "funnel": {
-  "seen": 43,
+  "seen": 44,
   "passed": 2,
   "kills": {
    "+N% in Nh": 3,
@@ -170,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T01:37:48+08:00",
+ "updated_at": "2026-12-04T01:42:53+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
