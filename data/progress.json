@@ -1,5 +1,5 @@
 {
- "updated": "Thu 03 Dec 10:02 MYT",
+ "updated": "Thu 03 Dec 11:58 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,10 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "FdQhCU",
+   "symbol": "GTA6 Coin",
    "time": "10:02",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 46%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=FdQhCUVthDbx6g4FdB2bTbcjCR4GKYMfutFDjLEfpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "FdQhCUVthDbx6g4FdB2bTbcjCR4GKYMfutFDjLEfpump"
   },
@@ -125,12 +125,12 @@
   }
  ],
  "funnel": {
-  "seen": 47,
+  "seen": 44,
   "passed": 2,
   "kills": {
-   "liq $NK": 29,
+   "liq $NK": 28,
    "+N% in Nh": 4,
-   "top N hold N%": 3,
+   "top N hold N%": 4,
    "copycat of BUFFETT": 2
   },
   "refusals": {
@@ -170,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-03T10:02:47+08:00",
+ "updated_at": "2026-12-03T11:58:55+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
