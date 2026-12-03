@@ -1,5 +1,5 @@
 {
- "updated": "Thu 03 Dec 19:12 MYT",
+ "updated": "Thu 03 Dec 20:09 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,26 +12,26 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "3m4Dvp",
+   "symbol": "SPYLOVE",
    "time": "19:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=3m4DvpqVqjssLaYLicXNwJCGw16ZyXyKXrf4XjLfpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "3m4DvpqVqjssLaYLicXNwJCGw16ZyXyKXrf4XjLfpump"
   },
   {
    "symbol": "CR7",
    "time": "19:06",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7pCwJ6E7ZARVKg6fECkFxBSgE9Te2KqfHzcMabw5pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7pCwJ6E7ZARVKg6fECkFxBSgE9Te2KqfHzcMabw5pump"
   },
   {
    "symbol": "$AURA",
    "time": "19:05",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7FBCDacvwTqzTtiqJpvHqnWRZMxwXPFwPSU6PrXLpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7FBCDacvwTqzTtiqJpvHqnWRZMxwXPFwPSU6PrXLpump"
   },
@@ -126,15 +126,14 @@
  ],
  "funnel": {
   "seen": 37,
-  "passed": 2,
+  "passed": 1,
   "kills": {
-   "liq $NK": 25,
    "top N hold N%": 4,
+   "liq $NK": 25,
    "+N% in Nh": 2,
    "copycat of BUFFETT": 2
   },
   "refusals": {
-   "liquidity down 87%": 1,
    "dev sold": 1
   }
  },
@@ -170,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-03T19:12:45+08:00",
+ "updated_at": "2026-12-03T20:09:52+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
