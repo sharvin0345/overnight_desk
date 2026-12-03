@@ -1,5 +1,5 @@
 {
- "updated": "Thu 03 Dec 17:11 MYT",
+ "updated": "Thu 03 Dec 18:06 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -14,8 +14,8 @@
   {
    "symbol": "HERMES",
    "time": "17:06",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.3K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=eBMbCr7BaU2kSV7Y95R6ayVhvycLSLRqKvUamGepump&chainId=1399811149&r=savipww&source=share_link",
    "address": "eBMbCr7BaU2kSV7Y95R6ayVhvycLSLRqKvUamGepump"
   },
@@ -129,7 +129,7 @@
   "passed": 2,
   "kills": {
    "+N% in Nh": 3,
-   "liq $NK": 24,
+   "liq $NK": 25,
    "top N hold N%": 4,
    "copycat of BUFFETT": 2
   },
@@ -170,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-03T17:11:38+08:00",
+ "updated_at": "2026-12-03T18:06:15+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
