@@ -1,5 +1,5 @@
 {
- "updated": "Thu 03 Dec 22:13 MYT",
+ "updated": "Thu 03 Dec 23:20 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,10 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "F6nc8u",
+   "symbol": "Warren",
    "time": "22:02",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: copycat of Warren",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=F6nc8uToGbTnh3nUz1vvry1rPcdpceEpU5vbS2xipump&chainId=1399811149&r=savipww&source=share_link",
    "address": "F6nc8uToGbTnh3nUz1vvry1rPcdpceEpU5vbS2xipump"
   },
@@ -125,13 +125,14 @@
   }
  ],
  "funnel": {
-  "seen": 48,
+  "seen": 46,
   "passed": 1,
   "kills": {
-   "top N hold N%": 6,
-   "liq $NK": 33,
+   "liq $NK": 30,
+   "top N hold N%": 5,
    "+N% in Nh": 3,
-   "copycat of BUFFETT": 2
+   "copycat of BUFFETT": 2,
+   "copycat of Warren": 1
   },
   "refusals": {
    "dev sold": 1
@@ -169,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-03T22:13:34+08:00",
+ "updated_at": "2026-12-03T23:20:02+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
