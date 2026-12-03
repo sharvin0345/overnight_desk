@@ -1,15 +1,39 @@
 {
- "updated": "Fri 04 Dec 02:03 MYT",
+ "updated": "Fri 04 Dec 02:14 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-12-03",
- "balance": "$107.58",
- "cash": "$107.58",
- "pnl_pct": 0.0,
- "pnl_pct_label": "+0.00%",
- "positions": [],
- "trades": [],
+ "balance": "$106.53",
+ "cash": "$96.22",
+ "pnl_pct": -0.98,
+ "pnl_pct_label": "-0.98%",
+ "positions": [
+  {
+   "symbol": "Qlab",
+   "size": "$11.36",
+   "entry": "3.1132653e-05",
+   "now": "2.824e-05",
+   "pnl_pct": -9.3,
+   "stop": "2.6462755e-05",
+   "tp": "4.669898e-05",
+   "tp_done": false,
+   "trail": false,
+   "link": "https://fomo.family/coin?address=HLtJryU8bU92ZTV1UciFQV19ox62qzNFhE4GKCvbpump&chainId=1399811149&r=savipww&source=share_link"
+  }
+ ],
+ "trades": [
+  {
+   "symbol": "Qlab",
+   "time": "02:03",
+   "size": "$11.36",
+   "state": "open",
+   "pnl": null,
+   "pnl_pct": null,
+   "reason": null,
+   "link": "https://fomo.family/coin?address=HLtJryU8bU92ZTV1UciFQV19ox62qzNFhE4GKCvbpump&chainId=1399811149&r=savipww&source=share_link"
+  }
+ ],
  "coins": [
   {
    "symbol": "PQC",
@@ -54,8 +78,8 @@
   {
    "symbol": "Qlab",
    "time": "01:52",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Bought",
+   "verdict": "bought",
    "link": "https://fomo.family/coin?address=HLtJryU8bU92ZTV1UciFQV19ox62qzNFhE4GKCvbpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "HLtJryU8bU92ZTV1UciFQV19ox62qzNFhE4GKCvbpump"
   },
@@ -125,8 +149,8 @@
   }
  ],
  "funnel": {
-  "seen": 56,
-  "passed": 2,
+  "seen": 54,
+  "passed": 3,
   "kills": {
    "+N% in Nh": 3,
    "liq $NK": 33,
@@ -160,7 +184,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -170,8 +194,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T02:03:11+08:00",
+ "updated_at": "2026-12-04T02:14:55+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 107.58,
- "cash_usd": 107.58
+ "balance_usd": 106.53,
+ "cash_usd": 96.22
 }
