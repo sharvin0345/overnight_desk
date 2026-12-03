@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 01:58 MYT",
+ "updated": "Fri 04 Dec 02:03 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -70,16 +70,16 @@
   {
    "symbol": "B4OPN",
    "time": "01:51",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=Gs38vBU9U6LTz5js2c9tkbSKYTUz3FMBVvQvsPdJpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Gs38vBU9U6LTz5js2c9tkbSKYTUz3FMBVvQvsPdJpump"
   },
   {
    "symbol": "pruple",
    "time": "01:51",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=FjhvnmLGwV2DFLBRFWnP1QYsLHNVSk8Youhc9FXYpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "FjhvnmLGwV2DFLBRFWnP1QYsLHNVSk8Youhc9FXYpump"
   },
@@ -129,7 +129,7 @@
   "passed": 2,
   "kills": {
    "+N% in Nh": 3,
-   "liq $NK": 31,
+   "liq $NK": 33,
    "top N hold N%": 5,
    "copycat of BUFFETT": 1,
    "copycat of Warren": 1
@@ -170,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T01:58:06+08:00",
+ "updated_at": "2026-12-04T02:03:11+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 107.58,
  "cash_usd": 107.58
