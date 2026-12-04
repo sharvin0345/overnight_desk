@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 14:45 MYT",
+ "updated": "Fri 04 Dec 14:51 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -185,7 +185,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -195,7 +195,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T14:45:14+08:00",
+ "updated_at": "2026-12-04T14:51:26+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
