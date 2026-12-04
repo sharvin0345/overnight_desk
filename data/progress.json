@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 15:43 MYT",
+ "updated": "Fri 04 Dec 15:54 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -32,6 +32,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "Dv6gAZ",
+   "time": "15:44",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Dv6gAZG7kAQhxNmXMWGRDELQ2RJKhrBKrVLcQifepump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Dv6gAZG7kAQhxNmXMWGRDELQ2RJKhrBKrVLcQifepump"
+  },
   {
    "symbol": ".",
    "time": "15:39",
@@ -67,16 +75,16 @@
   {
    "symbol": "EXEN",
    "time": "15:34",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.7K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=GzQ2gcmyQPfn18AJ3s4J1JLfdx7AUXGK7kWUFbTpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "GzQ2gcmyQPfn18AJ3s4J1JLfdx7AUXGK7kWUFbTpump"
   },
   {
    "symbol": "NAEST",
    "time": "15:34",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 27%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9bGVLG2wB1zPE1kynkMe5McMLgqTK17ZESr4otZRpump"
   },
@@ -135,22 +143,14 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=7udN8PyfFjVR6wS9bVoGAz6unfipKPk7VJUvWhHhpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7udN8PyfFjVR6wS9bVoGAz6unfipKPk7VJUvWhHhpump"
-  },
-  {
-   "symbol": "GTAVI",
-   "time": "15:22",
-   "status": "Scanner killed: liq $1.5K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=FazbYNgrkH7QWqEf8d2EztNzDLUCSRoFBVawxM1Epump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "FazbYNgrkH7QWqEf8d2EztNzDLUCSRoFBVawxM1Epump"
   }
  ],
  "funnel": {
-  "seen": 151,
+  "seen": 152,
   "passed": 15,
   "kills": {
-   "liq $NK": 85,
-   "top N hold N%": 14,
+   "liq $NK": 86,
+   "top N hold N%": 15,
    "+N% in Nh": 12,
    "copycat of Warren": 2,
    "copycat of BUFFETT": 2,
@@ -186,7 +186,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -196,7 +196,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T15:43:34+08:00",
+ "updated_at": "2026-12-04T15:54:55+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
