@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 12:46 MYT",
+ "updated": "Fri 04 Dec 12:51 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -23,7 +23,47 @@
  ],
  "coins": [
   {
-   "symbol": "4oDk41",
+   "symbol": "FYZpEV",
+   "time": "12:51",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FYZpEVZCUFP85QZMTbRiht6G8UojcDeb13nUXVX1pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FYZpEVZCUFP85QZMTbRiht6G8UojcDeb13nUXVX1pump"
+  },
+  {
+   "symbol": "ELONCOIN",
+   "time": "12:49",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=A1LyA7sV9bo1mQ4tj3JxNxNjrMr7QvwBnubB1dFxtkNP&chainId=1399811149&r=savipww&source=share_link",
+   "address": "A1LyA7sV9bo1mQ4tj3JxNxNjrMr7QvwBnubB1dFxtkNP"
+  },
+  {
+   "symbol": "SOL❤️",
+   "time": "12:49",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=TBdbciXdkF5JbnBroCUhYoLZ14T1hqqEfYXfzcopump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "TBdbciXdkF5JbnBroCUhYoLZ14T1hqqEfYXfzcopump"
+  },
+  {
+   "symbol": "INUX",
+   "time": "12:49",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FtosEgeXZCNiqR2pBHNcm7Jysh4dprR9KEC6vAsXpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FtosEgeXZCNiqR2pBHNcm7Jysh4dprR9KEC6vAsXpump"
+  },
+  {
+   "symbol": "DOOMINU",
+   "time": "12:48",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=AFkr74CHhiQ88ML4eHb6LPNfd8SLhXx9TCwSjAwzpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "AFkr74CHhiQ88ML4eHb6LPNfd8SLhXx9TCwSjAwzpump"
+  },
+  {
+   "symbol": "OB",
    "time": "12:46",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -93,50 +133,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=F2FuaQZoqJ7CRLzJJGCgamn6hUjSdcxwDAK7cE5npump&chainId=1399811149&r=savipww&source=share_link",
    "address": "F2FuaQZoqJ7CRLzJJGCgamn6hUjSdcxwDAK7cE5npump"
-  },
-  {
-   "symbol": "Emmy",
-   "time": "11:46",
-   "status": "Scanner killed: +586% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump"
-  },
-  {
-   "symbol": "Sheep",
-   "time": "11:44",
-   "status": "Scanner killed: liq $4.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=hdqqMoWUnCpwnG7BbtC3nykWiZV53qqTfq9NC2wpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "hdqqMoWUnCpwnG7BbtC3nykWiZV53qqTfq9NC2wpump"
-  },
-  {
-   "symbol": "postq",
-   "time": "11:42",
-   "status": "Analyst refused: score 64 < 70",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq&chainId=1399811149&r=savipww&source=share_link",
-   "address": "3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq"
-  },
-  {
-   "symbol": "ADyujw",
-   "time": "11:41",
-   "status": "Scanner killed: dropped: unknown to DexScreener",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=ADyujwB2w5uPaUFFENB9Tkr21FNcEtp2osKqwGWFAWQ3&chainId=1399811149&r=savipww&source=share_link",
-   "address": "ADyujwB2w5uPaUFFENB9Tkr21FNcEtp2osKqwGWFAWQ3"
-  },
-  {
-   "symbol": "TL",
-   "time": "11:40",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=CFRq43q7gmb2yCD9UiypXxpiDgkLZaTjcuhZwdEdpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "CFRq43q7gmb2yCD9UiypXxpiDgkLZaTjcuhZwdEdpump"
   }
  ],
  "funnel": {
-  "seen": 90,
+  "seen": 95,
   "passed": 10,
   "kills": {
    "liq $NK": 55,
@@ -184,7 +184,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T12:46:50+08:00",
+ "updated_at": "2026-12-04T12:51:55+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 102.92,
  "cash_usd": 102.92
