@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 13:07 MYT",
+ "updated": "Fri 04 Dec 13:12 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,46 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "H2aNnd",
+   "time": "13:12",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=H2aNndL3hiysqsrbLP2MxK2BQqSDMK7goDJZ8NDmpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "H2aNndL3hiysqsrbLP2MxK2BQqSDMK7goDJZ8NDmpump"
+  },
+  {
+   "symbol": "QX6cwd",
+   "time": "13:11",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=QX6cwd2PaPRb2hisBEptFypeGSpqib6V6piMZfQpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "QX6cwd2PaPRb2hisBEptFypeGSpqib6V6piMZfQpump"
+  },
+  {
+   "symbol": "H998s9",
+   "time": "13:11",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=H998s9VrRHJ2GgM4avR3qwRFAYMB7W2rHvgRRSXXpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "H998s9VrRHJ2GgM4avR3qwRFAYMB7W2rHvgRRSXXpump"
+  },
+  {
+   "symbol": "Muskrats",
+   "time": "13:10",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump"
+  },
+  {
+   "symbol": "FIGHT",
+   "time": "13:08",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=3mKToVC8js3BC4RiP2WXzge77CpLnGeBo5Hyjvcvpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "3mKToVC8js3BC4RiP2WXzge77CpLnGeBo5Hyjvcvpump"
+  },
   {
    "symbol": "QEPE",
    "time": "13:03",
@@ -93,50 +133,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=TBdbciXdkF5JbnBroCUhYoLZ14T1hqqEfYXfzcopump&chainId=1399811149&r=savipww&source=share_link",
    "address": "TBdbciXdkF5JbnBroCUhYoLZ14T1hqqEfYXfzcopump"
-  },
-  {
-   "symbol": "INUX",
-   "time": "12:49",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=FtosEgeXZCNiqR2pBHNcm7Jysh4dprR9KEC6vAsXpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "FtosEgeXZCNiqR2pBHNcm7Jysh4dprR9KEC6vAsXpump"
-  },
-  {
-   "symbol": "DOOMINU",
-   "time": "12:48",
-   "status": "Scanner killed: top 10 hold 41%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=AFkr74CHhiQ88ML4eHb6LPNfd8SLhXx9TCwSjAwzpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "AFkr74CHhiQ88ML4eHb6LPNfd8SLhXx9TCwSjAwzpump"
-  },
-  {
-   "symbol": "OB",
-   "time": "12:46",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=4oDk41e7nBxjz184mj2QL976GhXLws2jxScDNfGxpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "4oDk41e7nBxjz184mj2QL976GhXLws2jxScDNfGxpump"
-  },
-  {
-   "symbol": "GTA 6",
-   "time": "12:44",
-   "status": "Scanner killed: top 10 hold 50%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=2bGMg5hmEzEF1qQwBK6yb8m4ZtArBk8SxUmMKUfYpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "2bGMg5hmEzEF1qQwBK6yb8m4ZtArBk8SxUmMKUfYpump"
-  },
-  {
-   "symbol": "Xs3oZw",
-   "time": "12:37",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8"
   }
  ],
  "funnel": {
-  "seen": 101,
+  "seen": 106,
   "passed": 10,
   "kills": {
    "liq $NK": 61,
@@ -184,7 +184,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T13:07:08+08:00",
+ "updated_at": "2026-12-04T13:12:12+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 102.92,
  "cash_usd": 102.92
