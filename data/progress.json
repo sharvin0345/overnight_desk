@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 19:06 MYT",
+ "updated": "Fri 04 Dec 21:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -35,8 +35,8 @@
   {
    "symbol": "SCRVAN",
    "time": "19:05",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7GXgqrJbAwyuSJns1oFZ5Wnno3xnNhZc59Ti5roipump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7GXgqrJbAwyuSJns1oFZ5Wnno3xnNhZc59Ti5roipump"
   },
@@ -146,10 +146,10 @@
   }
  ],
  "funnel": {
-  "seen": 161,
+  "seen": 159,
   "passed": 15,
   "kills": {
-   "liq $NK": 94,
+   "liq $NK": 92,
    "top N hold N%": 20,
    "+N% in Nh": 12,
    "copycat of Warren": 2,
@@ -186,7 +186,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "connecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -196,7 +196,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T19:06:38+08:00",
+ "updated_at": "2026-12-04T21:05:36+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
