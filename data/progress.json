@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 00:21 MYT",
+ "updated": "Sat 05 Dec 01:17 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,18 @@
  "trades": [],
  "coins": [
   {
+   "symbol": "GORLOCK",
+   "time": "00:21",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=J7DAQmqLvKYeHrfsUUJyBRh1731CZonektYAijsfpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "J7DAQmqLvKYeHrfsUUJyBRh1731CZonektYAijsfpump"
+  },
+  {
    "symbol": "MRV",
    "time": "23:59",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 35%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=Ym25nycTVgzXLGBwjBKZ4tbYdRrVhNegW9NuRqopump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Ym25nycTVgzXLGBwjBKZ4tbYdRrVhNegW9NuRqopump"
   },
@@ -114,23 +122,15 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=Dv6gAZG7kAQhxNmXMWGRDELQ2RJKhrBKrVLcQifepump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Dv6gAZG7kAQhxNmXMWGRDELQ2RJKhrBKrVLcQifepump"
-  },
-  {
-   "symbol": ".",
-   "time": "15:39",
-   "status": "Scanner killed: top 10 hold 99%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=5eM4RiVmkYZexgqqCL7z9E5Jscb7NQUQjrAf4x15pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "5eM4RiVmkYZexgqqCL7z9E5Jscb7NQUQjrAf4x15pump"
   }
  ],
  "funnel": {
-  "seen": 144,
+  "seen": 140,
   "passed": 14,
   "kills": {
-   "liq $NK": 84,
    "+N% in Nh": 11,
-   "top N hold N%": 18,
+   "top N hold N%": 19,
+   "liq $NK": 83,
    "copycat of BUFFETT": 2,
    "dropped: unknown to DexScreener": 4,
    "copycat of Warren": 1
@@ -175,7 +175,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T00:21:39+08:00",
+ "updated_at": "2026-12-05T01:17:48+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
