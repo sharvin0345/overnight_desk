@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 15:13 MYT",
+ "updated": "Fri 04 Dec 15:18 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -43,8 +43,8 @@
   {
    "symbol": "DCTY",
    "time": "15:02",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: +20762% in 1h",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "ae9Pkqg1WPT4xZLLYxULj2Ck41a5qQGj2yZiTjQpump"
   },
@@ -151,7 +151,7 @@
   "kills": {
    "liq $NK": 79,
    "top N hold N%": 10,
-   "+N% in Nh": 11,
+   "+N% in Nh": 12,
    "copycat of Warren": 2,
    "copycat of BUFFETT": 2,
    "dropped: unknown to DexScreener": 3
@@ -196,7 +196,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T15:13:06+08:00",
+ "updated_at": "2026-12-04T15:18:11+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
