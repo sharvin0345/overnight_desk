@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 23:04 MYT",
+ "updated": "Sat 05 Dec 00:21 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -9,29 +9,16 @@
  "pnl_pct": -8.0,
  "pnl_pct_label": "-8.00%",
  "positions": [],
- "trades": [
-  {
-   "symbol": "Muskrats",
-   "time": "13:22",
-   "size": "$12.35",
-   "state": "closed",
-   "pnl": "-$8.23",
-   "pnl_pct": -66.6,
-   "reason": "stop",
-   "link": "https://fomo.family/coin?address=249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump&chainId=1399811149&r=savipww&source=share_link"
-  },
-  {
-   "symbol": "Qlab",
-   "time": "02:03",
-   "size": "$11.36",
-   "state": "closed",
-   "pnl": "-$4.67",
-   "pnl_pct": -41.1,
-   "reason": "stop",
-   "link": "https://fomo.family/coin?address=HLtJryU8bU92ZTV1UciFQV19ox62qzNFhE4GKCvbpump&chainId=1399811149&r=savipww&source=share_link"
-  }
- ],
+ "trades": [],
  "coins": [
+  {
+   "symbol": "MRV",
+   "time": "23:59",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Ym25nycTVgzXLGBwjBKZ4tbYdRrVhNegW9NuRqopump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Ym25nycTVgzXLGBwjBKZ4tbYdRrVhNegW9NuRqopump"
+  },
   {
    "symbol": "SCRVAN",
    "time": "19:05",
@@ -135,19 +122,11 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=5eM4RiVmkYZexgqqCL7z9E5Jscb7NQUQjrAf4x15pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "5eM4RiVmkYZexgqqCL7z9E5Jscb7NQUQjrAf4x15pump"
-  },
-  {
-   "symbol": "DCTY",
-   "time": "15:39",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=E2L2b47h7KWcgXmxyA3DczHBNffMEXRgV4kZxuurpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "E2L2b47h7KWcgXmxyA3DczHBNffMEXRgV4kZxuurpump"
   }
  ],
  "funnel": {
-  "seen": 145,
-  "passed": 15,
+  "seen": 144,
+  "passed": 14,
   "kills": {
    "liq $NK": 84,
    "+N% in Nh": 11,
@@ -157,8 +136,8 @@
    "copycat of Warren": 1
   },
   "refusals": {
-   "dev sold": 3,
    "no data: dev": 1,
+   "dev sold": 2,
    "score 64 < 70": 1,
    "insiders hold 40%": 1,
    "score 62 < 70": 1
@@ -196,7 +175,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T23:04:16+08:00",
+ "updated_at": "2026-12-05T00:21:39+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
