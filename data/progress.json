@@ -1,15 +1,25 @@
 {
- "updated": "Fri 04 Dec 13:22 MYT",
+ "updated": "Fri 04 Dec 13:57 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-12-04",
- "balance": "$102.92",
- "cash": "$102.92",
- "pnl_pct": 0.0,
- "pnl_pct_label": "+0.00%",
+ "balance": "$94.69",
+ "cash": "$94.69",
+ "pnl_pct": -8.0,
+ "pnl_pct_label": "-8.00%",
  "positions": [],
  "trades": [
+  {
+   "symbol": "Muskrats",
+   "time": "13:22",
+   "size": "$12.35",
+   "state": "closed",
+   "pnl": "-$8.23",
+   "pnl_pct": -66.6,
+   "reason": "stop",
+   "link": "https://fomo.family/coin?address=249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump&chainId=1399811149&r=savipww&source=share_link"
+  },
   {
    "symbol": "Qlab",
    "time": "02:03",
@@ -22,6 +32,46 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "FIGHT",
+   "time": "13:25",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=5fWnL3b4MF79Srha47bFRkWo3NZTC2pz3S53gRUJpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "5fWnL3b4MF79Srha47bFRkWo3NZTC2pz3S53gRUJpump"
+  },
+  {
+   "symbol": "HOLDHOUND",
+   "time": "13:24",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=B6kFaSdTnk4AMM9NtdqEFMaMuLY1K6v2foNiBGKypump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "B6kFaSdTnk4AMM9NtdqEFMaMuLY1K6v2foNiBGKypump"
+  },
+  {
+   "symbol": "FSD",
+   "time": "13:23",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump"
+  },
+  {
+   "symbol": "USPR",
+   "time": "13:23",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=5iw9YKF5wB4R1GWkx1agMbE2X6Mvun1EWSdXBCyCpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "5iw9YKF5wB4R1GWkx1agMbE2X6Mvun1EWSdXBCyCpump"
+  },
+  {
+   "symbol": "PRTT",
+   "time": "13:23",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=vrSafoiJRvYizY8hvP2Jc5uNZHAvYJKqMN2yPGgpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "vrSafoiJRvYizY8hvP2Jc5uNZHAvYJKqMN2yPGgpump"
+  },
   {
    "symbol": "Warren",
    "time": "13:17",
@@ -41,24 +91,24 @@
   {
    "symbol": "DOGE PAID",
    "time": "13:16",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=M8aZGyy5Ps99HQvE8rHsCBvnzmGDnPbxgm47FbBpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "M8aZGyy5Ps99HQvE8rHsCBvnzmGDnPbxgm47FbBpump"
   },
   {
    "symbol": "fauline",
    "time": "13:15",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=45C4pKdaepU9WJVqzfjkokPQduaR4SbbiqbBf7Pgpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "45C4pKdaepU9WJVqzfjkokPQduaR4SbbiqbBf7Pgpump"
   },
   {
    "symbol": "catmask",
    "time": "13:14",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump"
   },
@@ -89,57 +139,17 @@
   {
    "symbol": "Muskrats",
    "time": "13:10",
-   "status": "Analyst passed (score 88.0)",
-   "verdict": "pass",
+   "status": "Bought, then stop -8.23",
+   "verdict": "bought",
    "link": "https://fomo.family/coin?address=249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump"
-  },
-  {
-   "symbol": "FIGHT",
-   "time": "13:08",
-   "status": "Scanner killed: liq $2.2K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=3mKToVC8js3BC4RiP2WXzge77CpLnGeBo5Hyjvcvpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "3mKToVC8js3BC4RiP2WXzge77CpLnGeBo5Hyjvcvpump"
-  },
-  {
-   "symbol": "QEPE",
-   "time": "13:03",
-   "status": "Scanner killed: +7605% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=14Vt4eAF3fCfqfPgfb26YbQ2ENGCWiVuk5Lgv7HKpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "14Vt4eAF3fCfqfPgfb26YbQ2ENGCWiVuk5Lgv7HKpump"
-  },
-  {
-   "symbol": "ci",
-   "time": "13:02",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=DsTbPKTkajh1fvviQvPBrwjCr4KWusHQzEPueNDUpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "DsTbPKTkajh1fvviQvPBrwjCr4KWusHQzEPueNDUpump"
-  },
-  {
-   "symbol": "SQUIRLY",
-   "time": "13:02",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=9KrpZo5QzB2m1D3Dz9S6Y9FACy6Dq6nYqwE1U15jpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "9KrpZo5QzB2m1D3Dz9S6Y9FACy6Dq6nYqwE1U15jpump"
-  },
-  {
-   "symbol": "$LA BEAST",
-   "time": "12:54",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=H2rezn9eMj31zcZND5hBk3sMJKwAbbNGX3ds2qrbpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "H2rezn9eMj31zcZND5hBk3sMJKwAbbNGX3ds2qrbpump"
   }
  ],
  "funnel": {
-  "seen": 111,
+  "seen": 116,
   "passed": 11,
   "kills": {
-   "liq $NK": 65,
+   "liq $NK": 68,
    "top N hold N%": 7,
    "+N% in Nh": 6,
    "copycat of Warren": 1,
@@ -184,8 +194,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T13:22:21+08:00",
+ "updated_at": "2026-12-04T13:57:45+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 102.92,
- "cash_usd": 102.92
+ "balance_usd": 94.69,
+ "cash_usd": 94.69
 }
