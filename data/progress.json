@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 13:17 MYT",
+ "updated": "Fri 04 Dec 13:22 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -23,7 +23,15 @@
  ],
  "coins": [
   {
-   "symbol": "5URwoo",
+   "symbol": "Warren",
+   "time": "13:17",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=J9mN3gerRD9CzHw7wbmttKpRCCZ1LqxPzfnoSJ98pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "J9mN3gerRD9CzHw7wbmttKpRCCZ1LqxPzfnoSJ98pump"
+  },
+  {
+   "symbol": "$NOFENT",
    "time": "13:16",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -31,7 +39,7 @@
    "address": "5URwoovZriYWSVDrymdVMcFGcimn2pNgPocAqjv3pump"
   },
   {
-   "symbol": "M8aZGy",
+   "symbol": "DOGE PAID",
    "time": "13:16",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -57,40 +65,40 @@
   {
    "symbol": "BUFFETT",
    "time": "13:12",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: copycat of BUFFETT",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=H2aNndL3hiysqsrbLP2MxK2BQqSDMK7goDJZ8NDmpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "H2aNndL3hiysqsrbLP2MxK2BQqSDMK7goDJZ8NDmpump"
   },
   {
    "symbol": "GOTF",
    "time": "13:11",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: +640921% in 1h",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=QX6cwd2PaPRb2hisBEptFypeGSpqib6V6piMZfQpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "QX6cwd2PaPRb2hisBEptFypeGSpqib6V6piMZfQpump"
   },
   {
    "symbol": "tree",
    "time": "13:11",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=H998s9VrRHJ2GgM4avR3qwRFAYMB7W2rHvgRRSXXpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "H998s9VrRHJ2GgM4avR3qwRFAYMB7W2rHvgRRSXXpump"
   },
   {
    "symbol": "Muskrats",
    "time": "13:10",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst passed (score 88.0)",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump"
   },
   {
    "symbol": "FIGHT",
    "time": "13:08",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $2.2K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=3mKToVC8js3BC4RiP2WXzge77CpLnGeBo5Hyjvcvpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "3mKToVC8js3BC4RiP2WXzge77CpLnGeBo5Hyjvcvpump"
   },
@@ -125,25 +133,17 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=H2rezn9eMj31zcZND5hBk3sMJKwAbbNGX3ds2qrbpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "H2rezn9eMj31zcZND5hBk3sMJKwAbbNGX3ds2qrbpump"
-  },
-  {
-   "symbol": "QTC",
-   "time": "12:53",
-   "status": "Scanner killed: liq $8.5K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4&chainId=1399811149&r=savipww&source=share_link",
-   "address": "QTCdhuDu2hoaNhCXGsj6iKL2gVsjaccXmtnjXufzNU4"
   }
  ],
  "funnel": {
-  "seen": 110,
-  "passed": 10,
+  "seen": 111,
+  "passed": 11,
   "kills": {
-   "liq $NK": 63,
+   "liq $NK": 65,
    "top N hold N%": 7,
-   "+N% in Nh": 5,
+   "+N% in Nh": 6,
    "copycat of Warren": 1,
-   "copycat of BUFFETT": 1,
+   "copycat of BUFFETT": 2,
    "dropped: unknown to DexScreener": 3
   },
   "refusals": {
@@ -184,7 +184,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T13:17:17+08:00",
+ "updated_at": "2026-12-04T13:22:21+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 102.92,
  "cash_usd": 102.92
