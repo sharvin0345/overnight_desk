@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 17:07 MYT",
+ "updated": "Fri 04 Dec 19:06 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -32,6 +32,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "SCRVAN",
+   "time": "19:05",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=7GXgqrJbAwyuSJns1oFZ5Wnno3xnNhZc59Ti5roipump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "7GXgqrJbAwyuSJns1oFZ5Wnno3xnNhZc59Ti5roipump"
+  },
   {
    "symbol": "Warren",
    "time": "16:58",
@@ -135,21 +143,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=E2L2b47h7KWcgXmxyA3DczHBNffMEXRgV4kZxuurpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "E2L2b47h7KWcgXmxyA3DczHBNffMEXRgV4kZxuurpump"
-  },
-  {
-   "symbol": "$BWIZ",
-   "time": "15:39",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=DErrbeYkYk3Ln4s1ExnSMnTBhJ2JBfUqwFze6GU3pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "DErrbeYkYk3Ln4s1ExnSMnTBhJ2JBfUqwFze6GU3pump"
   }
  ],
  "funnel": {
   "seen": 161,
   "passed": 15,
   "kills": {
-   "liq $NK": 95,
+   "liq $NK": 94,
    "top N hold N%": 20,
    "+N% in Nh": 12,
    "copycat of Warren": 2,
@@ -186,7 +186,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -196,7 +196,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T17:07:52+08:00",
+ "updated_at": "2026-12-04T19:06:38+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
