@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 21:05 MYT",
+ "updated": "Fri 04 Dec 23:04 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -146,15 +146,15 @@
   }
  ],
  "funnel": {
-  "seen": 159,
+  "seen": 145,
   "passed": 15,
   "kills": {
-   "liq $NK": 92,
-   "top N hold N%": 20,
-   "+N% in Nh": 12,
-   "copycat of Warren": 2,
+   "liq $NK": 84,
+   "+N% in Nh": 11,
+   "top N hold N%": 18,
    "copycat of BUFFETT": 2,
-   "dropped: unknown to DexScreener": 4
+   "dropped: unknown to DexScreener": 4,
+   "copycat of Warren": 1
   },
   "refusals": {
    "dev sold": 3,
@@ -186,7 +186,7 @@
    "state": "ok"
   }
  ],
- "ws": "connecting",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -196,7 +196,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T21:05:36+08:00",
+ "updated_at": "2026-12-04T23:04:16+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
