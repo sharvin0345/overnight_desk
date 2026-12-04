@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 11:40 MYT",
+ "updated": "Fri 04 Dec 11:45 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,30 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "Sheep",
+   "time": "11:44",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=hdqqMoWUnCpwnG7BbtC3nykWiZV53qqTfq9NC2wpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "hdqqMoWUnCpwnG7BbtC3nykWiZV53qqTfq9NC2wpump"
+  },
+  {
+   "symbol": "postq",
+   "time": "11:42",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq&chainId=1399811149&r=savipww&source=share_link",
+   "address": "3W8yKeJM2pnGbyzuncpcC6JkMfvxfbbUSTHADPBpostq"
+  },
+  {
+   "symbol": "ADyujw",
+   "time": "11:41",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=ADyujwB2w5uPaUFFENB9Tkr21FNcEtp2osKqwGWFAWQ3&chainId=1399811149&r=savipww&source=share_link",
+   "address": "ADyujwB2w5uPaUFFENB9Tkr21FNcEtp2osKqwGWFAWQ3"
+  },
   {
    "symbol": "TL",
    "time": "11:40",
@@ -57,24 +81,24 @@
   {
    "symbol": "MTC",
    "time": "11:32",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst passed (score 81.0), then skip: crash -38%",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump"
   },
   {
    "symbol": "Totem",
    "time": "11:31",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $8.1K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=GVQ5qPa2S3UWbd5aoCnN1YGdAzn9K9YfqqizQwBfpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "GVQ5qPa2S3UWbd5aoCnN1YGdAzn9K9YfqqizQwBfpump"
   },
   {
    "symbol": "Ronaldinh",
    "time": "11:29",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=9uTagxsP4MVL5FJeD4dNCrzUf8KuGhWZGT5v8MS3pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9uTagxsP4MVL5FJeD4dNCrzUf8KuGhWZGT5v8MS3pump"
   },
@@ -109,37 +133,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=58G5YtbU5Y2dFqj6qNfpZw3y1PQABjJHmhTgSodppump&chainId=1399811149&r=savipww&source=share_link",
    "address": "58G5YtbU5Y2dFqj6qNfpZw3y1PQABjJHmhTgSodppump"
-  },
-  {
-   "symbol": "Bob",
-   "time": "11:11",
-   "status": "Analyst refused: dev sold",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump"
-  },
-  {
-   "symbol": "ZINU",
-   "time": "11:11",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=BNnEVetKDYt4mWgsrCPTcAMpkspVABs5d6V3a6mqpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "BNnEVetKDYt4mWgsrCPTcAMpkspVABs5d6V3a6mqpump"
-  },
-  {
-   "symbol": "MINECRAFT2",
-   "time": "11:10",
-   "status": "Scanner killed: liq $0.9K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=4ZbK5fyGwNKB6J62EYgXubPW3DvA7Kgobg1gKYd1Ur2k&chainId=1399811149&r=savipww&source=share_link",
-   "address": "4ZbK5fyGwNKB6J62EYgXubPW3DvA7Kgobg1gKYd1Ur2k"
   }
  ],
  "funnel": {
-  "seen": 77,
-  "passed": 5,
+  "seen": 80,
+  "passed": 6,
   "kills": {
-   "liq $NK": 45,
+   "liq $NK": 47,
    "top N hold N%": 5,
    "+N% in Nh": 3,
    "copycat of Warren": 1,
@@ -183,7 +183,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T11:40:29+08:00",
+ "updated_at": "2026-12-04T11:45:34+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 102.92,
  "cash_usd": 102.92
