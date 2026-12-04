@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 16:19 MYT",
+ "updated": "Fri 04 Dec 16:24 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -32,6 +32,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "MOGMAS",
+   "time": "16:22",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FrBbF1ZLJkULNybjXoTm8Jv7aj9LQ7xx8SdpdA9opump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FrBbF1ZLJkULNybjXoTm8Jv7aj9LQ7xx8SdpdA9opump"
+  },
   {
    "symbol": "SEX",
    "time": "16:15",
@@ -135,18 +143,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=DRmTZsb3xpWa17i43Q5baN5ehE9WRpUeB9Yx77ZApump&chainId=1399811149&r=savipww&source=share_link",
    "address": "DRmTZsb3xpWa17i43Q5baN5ehE9WRpUeB9Yx77ZApump"
-  },
-  {
-   "symbol": ".",
-   "time": "15:29",
-   "status": "Scanner killed: top 10 hold 97%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=E9xZ6ktBrnezdB3i34BgnCkj81M7BYHpwL7W7MQXpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "E9xZ6ktBrnezdB3i34BgnCkj81M7BYHpwL7W7MQXpump"
   }
  ],
  "funnel": {
-  "seen": 157,
+  "seen": 158,
   "passed": 15,
   "kills": {
    "liq $NK": 91,
@@ -154,7 +154,7 @@
    "+N% in Nh": 12,
    "copycat of Warren": 2,
    "copycat of BUFFETT": 2,
-   "dropped: unknown to DexScreener": 3
+   "dropped: unknown to DexScreener": 4
   },
   "refusals": {
    "dev sold": 3,
@@ -196,7 +196,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T16:19:28+08:00",
+ "updated_at": "2026-12-04T16:24:32+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
