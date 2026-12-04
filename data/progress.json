@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 12:40 MYT",
+ "updated": "Fri 04 Dec 12:46 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,22 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "4oDk41",
+   "time": "12:46",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=4oDk41e7nBxjz184mj2QL976GhXLws2jxScDNfGxpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "4oDk41e7nBxjz184mj2QL976GhXLws2jxScDNfGxpump"
+  },
+  {
+   "symbol": "GTA 6",
+   "time": "12:44",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=2bGMg5hmEzEF1qQwBK6yb8m4ZtArBk8SxUmMKUfYpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "2bGMg5hmEzEF1qQwBK6yb8m4ZtArBk8SxUmMKUfYpump"
+  },
   {
    "symbol": "Xs3oZw",
    "time": "12:37",
@@ -105,8 +121,8 @@
   {
    "symbol": "ADyujw",
    "time": "11:41",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: dropped: unknown to DexScreener",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=ADyujwB2w5uPaUFFENB9Tkr21FNcEtp2osKqwGWFAWQ3&chainId=1399811149&r=savipww&source=share_link",
    "address": "ADyujwB2w5uPaUFFENB9Tkr21FNcEtp2osKqwGWFAWQ3"
   },
@@ -117,26 +133,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=CFRq43q7gmb2yCD9UiypXxpiDgkLZaTjcuhZwdEdpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "CFRq43q7gmb2yCD9UiypXxpiDgkLZaTjcuhZwdEdpump"
-  },
-  {
-   "symbol": "Emmy",
-   "time": "11:36",
-   "status": "Scanner killed: liq $1.3K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=8T896ySBVrafGFhFeVWHVk4rn8GLCc2Y2WEMGAK7pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "8T896ySBVrafGFhFeVWHVk4rn8GLCc2Y2WEMGAK7pump"
-  },
-  {
-   "symbol": "CR7",
-   "time": "11:36",
-   "status": "Analyst passed (score 77.0), then skip: no dip",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=HxXuZKei1rsC3TMG9f8F7PqnzV1a36rncDdn18Bpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "HxXuZKei1rsC3TMG9f8F7PqnzV1a36rncDdn18Bpump"
   }
  ],
  "funnel": {
-  "seen": 88,
+  "seen": 90,
   "passed": 10,
   "kills": {
    "liq $NK": 55,
@@ -144,7 +144,7 @@
    "+N% in Nh": 4,
    "copycat of Warren": 1,
    "copycat of BUFFETT": 1,
-   "dropped: unknown to DexScreener": 2
+   "dropped: unknown to DexScreener": 3
   },
   "refusals": {
    "dev sold": 2,
@@ -184,7 +184,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T12:40:11+08:00",
+ "updated_at": "2026-12-04T12:46:50+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 102.92,
  "cash_usd": 102.92
