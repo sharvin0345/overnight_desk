@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 14:06 MYT",
+ "updated": "Fri 04 Dec 14:11 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -33,7 +33,23 @@
  ],
  "coins": [
   {
-   "symbol": "DwVLD5",
+   "symbol": "ACR",
+   "time": "14:07",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=zGNpshXHNQDGnogd7Exp1YYMvSNvJn85gk7gvLfpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "zGNpshXHNQDGnogd7Exp1YYMvSNvJn85gk7gvLfpump"
+  },
+  {
+   "symbol": "hide",
+   "time": "14:07",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=2yTCUkN2vQU8dPGWioDuz14cyNMUcySTBijY9B5xpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "2yTCUkN2vQU8dPGWioDuz14cyNMUcySTBijY9B5xpump"
+  },
+  {
+   "symbol": "ATX",
    "time": "14:05",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -43,8 +59,8 @@
   {
    "symbol": "Suzy",
    "time": "13:59",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 58%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=2ZaJsU6NfzjQjB5kfjrhUvxnHq59CgznAJ6xZ95Hpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "2ZaJsU6NfzjQjB5kfjrhUvxnHq59CgznAJ6xZ95Hpump"
   },
@@ -127,30 +143,14 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "HF5gKoaaxcn3LfJD1cDfwTE9kbmx6HHmh6aG9PZMpump"
-  },
-  {
-   "symbol": "BUFFETT",
-   "time": "13:12",
-   "status": "Scanner killed: copycat of BUFFETT",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=H2aNndL3hiysqsrbLP2MxK2BQqSDMK7goDJZ8NDmpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "H2aNndL3hiysqsrbLP2MxK2BQqSDMK7goDJZ8NDmpump"
-  },
-  {
-   "symbol": "GOTF",
-   "time": "13:11",
-   "status": "Scanner killed: +640921% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=QX6cwd2PaPRb2hisBEptFypeGSpqib6V6piMZfQpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "QX6cwd2PaPRb2hisBEptFypeGSpqib6V6piMZfQpump"
   }
  ],
  "funnel": {
-  "seen": 118,
+  "seen": 120,
   "passed": 13,
   "kills": {
    "liq $NK": 71,
-   "top N hold N%": 7,
+   "top N hold N%": 8,
    "+N% in Nh": 7,
    "copycat of Warren": 2,
    "copycat of BUFFETT": 2,
@@ -195,7 +195,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T14:06:21+08:00",
+ "updated_at": "2026-12-04T14:11:26+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
