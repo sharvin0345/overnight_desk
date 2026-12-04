@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 11:45 MYT",
+ "updated": "Fri 04 Dec 11:50 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "Emmy",
+   "time": "11:46",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump"
+  },
   {
    "symbol": "Sheep",
    "time": "11:44",
@@ -57,24 +65,24 @@
   {
    "symbol": "Emmy",
    "time": "11:36",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.3K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=8T896ySBVrafGFhFeVWHVk4rn8GLCc2Y2WEMGAK7pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "8T896ySBVrafGFhFeVWHVk4rn8GLCc2Y2WEMGAK7pump"
   },
   {
    "symbol": "CR7",
    "time": "11:36",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst passed (score 77.0)",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=HxXuZKei1rsC3TMG9f8F7PqnzV1a36rncDdn18Bpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "HxXuZKei1rsC3TMG9f8F7PqnzV1a36rncDdn18Bpump"
   },
   {
    "symbol": "Suzy",
    "time": "11:36",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $8.2K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP&chainId=1399811149&r=savipww&source=share_link",
    "address": "F3741WScS6TEpJNeMru887hWR8d4cwYxXQBwdcEdAbLP"
   },
@@ -125,21 +133,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=4AUZrREubiVDFCvPtXCCJ7pBxKx11LFedXoU1GTxpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "4AUZrREubiVDFCvPtXCCJ7pBxKx11LFedXoU1GTxpump"
-  },
-  {
-   "symbol": "HORS",
-   "time": "11:12",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=58G5YtbU5Y2dFqj6qNfpZw3y1PQABjJHmhTgSodppump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "58G5YtbU5Y2dFqj6qNfpZw3y1PQABjJHmhTgSodppump"
   }
  ],
  "funnel": {
-  "seen": 80,
-  "passed": 6,
+  "seen": 81,
+  "passed": 7,
   "kills": {
-   "liq $NK": 47,
+   "liq $NK": 49,
    "top N hold N%": 5,
    "+N% in Nh": 3,
    "copycat of Warren": 1,
@@ -183,7 +183,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T11:45:34+08:00",
+ "updated_at": "2026-12-04T11:50:38+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 102.92,
  "cash_usd": 102.92
