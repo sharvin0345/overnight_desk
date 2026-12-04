@@ -1,5 +1,5 @@
 {
- "updated": "Fri 04 Dec 12:56 MYT",
+ "updated": "Fri 04 Dec 13:02 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -65,32 +65,32 @@
   {
    "symbol": "SOL❤️",
    "time": "12:49",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=TBdbciXdkF5JbnBroCUhYoLZ14T1hqqEfYXfzcopump&chainId=1399811149&r=savipww&source=share_link",
    "address": "TBdbciXdkF5JbnBroCUhYoLZ14T1hqqEfYXfzcopump"
   },
   {
    "symbol": "INUX",
    "time": "12:49",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=FtosEgeXZCNiqR2pBHNcm7Jysh4dprR9KEC6vAsXpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "FtosEgeXZCNiqR2pBHNcm7Jysh4dprR9KEC6vAsXpump"
   },
   {
    "symbol": "DOOMINU",
    "time": "12:48",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 41%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=AFkr74CHhiQ88ML4eHb6LPNfd8SLhXx9TCwSjAwzpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "AFkr74CHhiQ88ML4eHb6LPNfd8SLhXx9TCwSjAwzpump"
   },
   {
    "symbol": "OB",
    "time": "12:46",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=4oDk41e7nBxjz184mj2QL976GhXLws2jxScDNfGxpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "4oDk41e7nBxjz184mj2QL976GhXLws2jxScDNfGxpump"
   },
@@ -139,8 +139,8 @@
   "seen": 98,
   "passed": 10,
   "kills": {
-   "liq $NK": 55,
-   "top N hold N%": 6,
+   "liq $NK": 58,
+   "top N hold N%": 7,
    "+N% in Nh": 4,
    "copycat of Warren": 1,
    "copycat of BUFFETT": 1,
@@ -184,7 +184,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-04T12:56:59+08:00",
+ "updated_at": "2026-12-04T13:02:03+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 102.92,
  "cash_usd": 102.92
