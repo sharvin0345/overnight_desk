@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 20:57 MYT",
+ "updated": "Sat 05 Dec 21:02 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,7 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "Do3zbv",
+   "symbol": "USAR",
    "time": "20:55",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -38,8 +38,8 @@
   {
    "symbol": "SAFE",
    "time": "20:49",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst refused: insiders hold 83%",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=5TnaHZCkMJ2GigMNS52sDNRUQPQYeiKpEtBhgWtUpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "5TnaHZCkMJ2GigMNS52sDNRUQPQYeiKpEtBhgWtUpump"
   },
@@ -62,7 +62,7 @@
   {
    "symbol": "988",
    "time": "20:45",
-   "status": "Scanner passed",
+   "status": "Analyst passed (score 93.0)",
    "verdict": "pass",
    "link": "https://fomo.family/coin?address=HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump&chainId=1399811149&r=savipww&source=share_link",
    "address": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump"
@@ -126,7 +126,7 @@
  ],
  "funnel": {
   "seen": 60,
-  "passed": 4,
+  "passed": 5,
   "kills": {
    "top N hold N%": 4,
    "liq $NK": 35,
@@ -136,7 +136,8 @@
   "refusals": {
    "liquidity down 81%": 1,
    "liquidity down 89%": 1,
-   "insiders hold 117%": 1
+   "insiders hold 117%": 1,
+   "insiders hold 83%": 1
   }
  },
  "bots": [
@@ -171,7 +172,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T20:57:06+08:00",
+ "updated_at": "2026-12-05T21:02:10+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
