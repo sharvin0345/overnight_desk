@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 10:33 MYT",
+ "updated": "Sat 05 Dec 14:04 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,18 +12,26 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "eccMGG",
-   "time": "09:59",
+   "symbol": "28UWMs",
+   "time": "11:01",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump"
+  },
+  {
+   "symbol": "ACR",
+   "time": "09:59",
+   "status": "Scanner killed: +10001% in 1h",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=eccMGGMuU8eGftx6DWEBFMepwRuthvCG48HXbr6pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "eccMGGMuU8eGftx6DWEBFMepwRuthvCG48HXbr6pump"
   },
   {
    "symbol": "GSknEB",
    "time": "09:59",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: dropped: unknown to DexScreener",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=GSknEBVLPAjjccmhimTkqgiDE3F1domQGnbMv2uXpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "GSknEBVLPAjjccmhimTkqgiDE3F1domQGnbMv2uXpump"
   },
@@ -114,32 +122,20 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=J7DAQmqLvKYeHrfsUUJyBRh1731CZonektYAijsfpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "J7DAQmqLvKYeHrfsUUJyBRh1731CZonektYAijsfpump"
-  },
-  {
-   "symbol": "MRV",
-   "time": "23:59",
-   "status": "Scanner killed: top 10 hold 35%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=Ym25nycTVgzXLGBwjBKZ4tbYdRrVhNegW9NuRqopump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Ym25nycTVgzXLGBwjBKZ4tbYdRrVhNegW9NuRqopump"
   }
  ],
  "funnel": {
-  "seen": 117,
-  "passed": 11,
+  "seen": 61,
+  "passed": 2,
   "kills": {
-   "liq $NK": 65,
-   "+N% in Nh": 10,
-   "dropped: unknown to DexScreener": 3,
-   "top N hold N%": 16,
-   "copycat of BUFFETT": 1,
-   "copycat of Warren": 1
+   "top N hold N%": 14,
+   "+N% in Nh": 6,
+   "liq $NK": 32,
+   "dropped: unknown to DexScreener": 2
   },
   "refusals": {
-   "dev sold": 2,
-   "score 64 < 70": 1,
-   "insiders hold 40%": 1,
-   "score 62 < 70": 1
+   "score 62 < 70": 1,
+   "dev sold": 1
   }
  },
  "bots": [
@@ -174,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T10:33:58+08:00",
+ "updated_at": "2026-12-05T14:04:59+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
