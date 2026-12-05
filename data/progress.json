@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 19:57 MYT",
+ "updated": "Sat 05 Dec 20:07 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,18 +12,26 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "CHEATED",
-   "time": "19:55",
+   "symbol": "LPASS",
+   "time": "20:07",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=DZxjGzz9vUPTiCi3wFrtP2SZ3LynKNSNBBY3AuFBpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "DZxjGzz9vUPTiCi3wFrtP2SZ3LynKNSNBBY3AuFBpump"
+  },
+  {
+   "symbol": "CHEATED",
+   "time": "19:55",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7uYLgW6bYYMM3AEn7UDKMhSzCP3pxBKKGF9Di8pLpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7uYLgW6bYYMM3AEn7UDKMhSzCP3pxBKKGF9Di8pLpump"
   },
   {
    "symbol": "QMONEY",
    "time": "19:55",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst refused: liquidity down 89%",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=8zg387gDCeiJXC3BGCbw1cpehHZkHx1afVRWy2d8pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "8zg387gDCeiJXC3BGCbw1cpehHZkHx1afVRWy2d8pump"
   },
@@ -114,27 +122,20 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=EqzoFxiTbHQKVVcSCduQca3GPdMbGNeUhsmcXLAFpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "EqzoFxiTbHQKVVcSCduQca3GPdMbGNeUhsmcXLAFpump"
-  },
-  {
-   "symbol": "Freeze",
-   "time": "18:49",
-   "status": "Scanner killed: top 10 hold 25%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump"
   }
  ],
  "funnel": {
-  "seen": 45,
-  "passed": 1,
+  "seen": 46,
+  "passed": 2,
   "kills": {
-   "liq $NK": 27,
    "top N hold N%": 3,
+   "liq $NK": 27,
    "+N% in Nh": 3,
    "dropped: unknown to DexScreener": 2
   },
   "refusals": {
-   "liquidity down 81%": 1
+   "liquidity down 81%": 1,
+   "liquidity down 89%": 1
   }
  },
  "bots": [
@@ -169,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T19:57:35+08:00",
+ "updated_at": "2026-12-05T20:07:41+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
