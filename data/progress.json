@@ -1,20 +1,20 @@
 {
- "updated": "Sat 05 Dec 22:07 MYT",
+ "updated": "Sat 05 Dec 23:01 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-12-05",
- "balance": "$100.56",
+ "balance": "$99.64",
  "cash": "$91.89",
- "pnl_pct": 6.21,
- "pnl_pct_label": "+6.21%",
+ "pnl_pct": 5.23,
+ "pnl_pct_label": "+5.23%",
  "positions": [
   {
    "symbol": "BTCTO",
    "size": "$11.36",
    "entry": "4.6857143e-05",
-   "now": "7.153e-05",
-   "pnl_pct": 52.7,
+   "now": "6.391e-05",
+   "pnl_pct": 36.4,
    "stop": "3.9828571e-05",
    "tp": "7.0285714e-05",
    "tp_done": true,
@@ -35,6 +35,22 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "mP144P",
+   "time": "23:01",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=mP144PYL6aCrEHx3H4yN1ZEhLkX17gFVoYnDdL1pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "mP144PYL6aCrEHx3H4yN1ZEhLkX17gFVoYnDdL1pump"
+  },
+  {
+   "symbol": "GG",
+   "time": "22:59",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FZbDfNnSoypZGBvKKNVNnL29mQVdJrD7EBXzMXKLpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FZbDfNnSoypZGBvKKNVNnL29mQVdJrD7EBXzMXKLpump"
+  },
   {
    "symbol": "DOOROC",
    "time": "21:43",
@@ -130,26 +146,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=FHAS1TRsGCB76obrc3bkSPsLLTXK3RBteUTMg4hKpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "FHAS1TRsGCB76obrc3bkSPsLLTXK3RBteUTMg4hKpump"
-  },
-  {
-   "symbol": "988",
-   "time": "20:45",
-   "status": "Analyst passed (score 93.0), then skip: crash -40%",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump"
-  },
-  {
-   "symbol": "USAR",
-   "time": "20:43",
-   "status": "Scanner killed: +113228% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=GRyGCERwfvvCNNjgGhpETMNpaYwymj5GGynxmtepump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "GRyGCERwfvvCNNjgGhpETMNpaYwymj5GGynxmtepump"
   }
  ],
  "funnel": {
-  "seen": 66,
+  "seen": 68,
   "passed": 6,
   "kills": {
    "top N hold N%": 4,
@@ -186,7 +186,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -196,8 +196,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T22:07:17+08:00",
+ "updated_at": "2026-12-05T23:01:53+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 100.56,
+ "balance_usd": 99.64,
  "cash_usd": 91.89
 }
