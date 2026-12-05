@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 15:05 MYT",
+ "updated": "Sat 05 Dec 17:07 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,18 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "BokbeX",
+   "symbol": "RENT",
+   "time": "16:08",
+   "status": "Scanner killed: liq $4.2K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump"
+  },
+  {
+   "symbol": "P=3N15",
    "time": "15:04",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 27%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump"
   },
@@ -114,29 +122,18 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=D5CdV7PiV4AHzr3WKwQWUv3g75Pa5anDMyR2jhN6pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "D5CdV7PiV4AHzr3WKwQWUv3g75Pa5anDMyR2jhN6pump"
-  },
-  {
-   "symbol": "Jenson 6",
-   "time": "02:58",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=AkW4BgMwLKuPYLJSaTychtWXWJw3WDxzBvm8A9Mapump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "AkW4BgMwLKuPYLJSaTychtWXWJw3WDxzBvm8A9Mapump"
   }
  ],
  "funnel": {
-  "seen": 47,
-  "passed": 2,
+  "seen": 19,
+  "passed": 0,
   "kills": {
-   "top N hold N%": 12,
-   "liq $NK": 27,
-   "+N% in Nh": 2,
-   "dropped: unknown to DexScreener": 2
+   "liq $NK": 9,
+   "top N hold N%": 2,
+   "+N% in Nh": 1,
+   "dropped: unknown to DexScreener": 1
   },
-  "refusals": {
-   "score 62 < 70": 1,
-   "dev sold": 1
-  }
+  "refusals": {}
  },
  "bots": [
   {
@@ -170,7 +167,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T15:05:13+08:00",
+ "updated_at": "2026-12-05T17:07:10+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
