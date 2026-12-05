@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 18:32 MYT",
+ "updated": "Sat 05 Dec 18:37 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,15 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "GdESc1",
+   "symbol": "QAURA",
+   "time": "18:34",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=P6Z69PFrZp4aEQoNqPk2aKqJL3b1TKB4HewrnGspump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "P6Z69PFrZp4aEQoNqPk2aKqJL3b1TKB4HewrnGspump"
+  },
+  {
+   "symbol": "GOTH",
    "time": "18:32",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -38,16 +46,16 @@
   {
    "symbol": "Light",
    "time": "18:24",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.2K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=8Zxtdym1q8wE87b8AWcTMMSzvon4LvgEcyiXbJhjpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "8Zxtdym1q8wE87b8AWcTMMSzvon4LvgEcyiXbJhjpump"
   },
   {
    "symbol": "NO",
    "time": "18:24",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst refused: liquidity down 81%",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=928aKWPtAymQCek2TXuspmXWfrD81K2ak3ZMTLjfpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "928aKWPtAymQCek2TXuspmXWfrD81K2ak3ZMTLjfpump"
   },
@@ -114,26 +122,20 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump"
-  },
-  {
-   "symbol": "cZP2ZH",
-   "time": "15:04",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=cZP2ZHFRPWafthxG7W6R1Z9wot4SJDTof9J9D8Lpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "cZP2ZHFRPWafthxG7W6R1Z9wot4SJDTof9J9D8Lpump"
   }
  ],
  "funnel": {
-  "seen": 30,
-  "passed": 0,
+  "seen": 31,
+  "passed": 1,
   "kills": {
-   "liq $NK": 14,
+   "liq $NK": 15,
    "top N hold N%": 2,
    "+N% in Nh": 1,
    "dropped: unknown to DexScreener": 1
   },
-  "refusals": {}
+  "refusals": {
+   "liquidity down 81%": 1
+  }
  },
  "bots": [
   {
@@ -167,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T18:32:52+08:00",
+ "updated_at": "2026-12-05T18:37:57+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
