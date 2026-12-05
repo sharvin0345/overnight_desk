@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 21:07 MYT",
+ "updated": "Sat 05 Dec 21:12 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "ArvBSJ",
+   "time": "21:11",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=ArvBSJgPwqbCZE3x9UyFyMw8zi1Pgi4KhwdSF38bpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "ArvBSJgPwqbCZE3x9UyFyMw8zi1Pgi4KhwdSF38bpump"
+  },
   {
    "symbol": "USAR",
    "time": "20:55",
@@ -114,18 +122,10 @@
    "verdict": "pass",
    "link": "https://fomo.family/coin?address=9nshM53AAjpZP4seKQwjYjYRYWjcJDZf7c19pjbpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9nshM53AAjpZP4seKQwjYjYRYWjcJDZf7c19pjbpump"
-  },
-  {
-   "symbol": "Gingy3",
-   "time": "20:08",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=9vxvQnC42JPYTqchj6YCucRQ1qE5LymRK41F6z2Jpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "9vxvQnC42JPYTqchj6YCucRQ1qE5LymRK41F6z2Jpump"
   }
  ],
  "funnel": {
-  "seen": 60,
+  "seen": 61,
   "passed": 5,
   "kills": {
    "top N hold N%": 4,
@@ -172,7 +172,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T21:07:14+08:00",
+ "updated_at": "2026-12-05T21:12:19+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
