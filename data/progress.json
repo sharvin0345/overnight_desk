@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 20:17 MYT",
+ "updated": "Sat 05 Dec 20:22 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -38,8 +38,8 @@
   {
    "symbol": "Gingy3",
    "time": "20:08",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=9vxvQnC42JPYTqchj6YCucRQ1qE5LymRK41F6z2Jpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9vxvQnC42JPYTqchj6YCucRQ1qE5LymRK41F6z2Jpump"
   },
@@ -76,7 +76,7 @@
    "address": "5sb5XeC6N7grQuECj2yFU7FscMkgrqEyTX7e9WUypump"
   },
   {
-   "symbol": "7yefNj",
+   "symbol": "BUY",
    "time": "19:33",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -129,7 +129,7 @@
   "passed": 2,
   "kills": {
    "top N hold N%": 3,
-   "liq $NK": 28,
+   "liq $NK": 29,
    "+N% in Nh": 3,
    "dropped: unknown to DexScreener": 2
   },
@@ -170,7 +170,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T20:17:50+08:00",
+ "updated_at": "2026-12-05T20:22:54+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
