@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 08:10 MYT",
+ "updated": "Sat 05 Dec 08:15 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,30 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "Homeless",
+   "time": "08:13",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump"
+  },
+  {
+   "symbol": "SpaceX",
+   "time": "08:13",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump"
+  },
+  {
+   "symbol": "Holders",
+   "time": "08:10",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump"
+  },
   {
    "symbol": "DUVAL",
    "time": "07:04",
@@ -98,34 +122,10 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=BHWQmQ5UvC7e3bgdjie9UPLRvWKQV771SZ8t92ukpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "BHWQmQ5UvC7e3bgdjie9UPLRvWKQV771SZ8t92ukpump"
-  },
-  {
-   "symbol": "trunk",
-   "time": "16:29",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=8TS51ZUsYQMkHE2k4QzKadDEZuZ11nYMb3RBPALxpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "8TS51ZUsYQMkHE2k4QzKadDEZuZ11nYMb3RBPALxpump"
-  },
-  {
-   "symbol": "Pois",
-   "time": "16:29",
-   "status": "Scanner killed: liq $7.2K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=CraShGkiqiR58Dp6gmth7kbsxXV8D9E1myfZFenipump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "CraShGkiqiR58Dp6gmth7kbsxXV8D9E1myfZFenipump"
-  },
-  {
-   "symbol": "trunk",
-   "time": "16:26",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6NzF238zfrx1cjEgsA2PcGpy4mZp5QSZYq3rsqaXpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6NzF238zfrx1cjEgsA2PcGpy4mZp5QSZYq3rsqaXpump"
   }
  ],
  "funnel": {
-  "seen": 113,
+  "seen": 116,
   "passed": 11,
   "kills": {
    "liq $NK": 64,
@@ -174,7 +174,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T08:10:03+08:00",
+ "updated_at": "2026-12-05T08:15:14+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
