@@ -1,53 +1,29 @@
 {
- "updated": "Sat 05 Dec 23:01 MYT",
+ "updated": "Sun 06 Dec 00:10 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-12-05",
- "balance": "$99.64",
- "cash": "$91.89",
- "pnl_pct": 5.23,
- "pnl_pct_label": "+5.23%",
- "positions": [
-  {
-   "symbol": "BTCTO",
-   "size": "$11.36",
-   "entry": "4.6857143e-05",
-   "now": "6.391e-05",
-   "pnl_pct": 36.4,
-   "stop": "3.9828571e-05",
-   "tp": "7.0285714e-05",
-   "tp_done": true,
-   "trail": true,
-   "link": "https://fomo.family/coin?address=Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump&chainId=1399811149&r=savipww&source=share_link"
-  }
- ],
- "trades": [
-  {
-   "symbol": "BTCTO",
-   "time": "21:45",
-   "size": "$11.36",
-   "state": "open",
-   "pnl": null,
-   "pnl_pct": null,
-   "reason": null,
-   "link": "https://fomo.family/coin?address=Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump&chainId=1399811149&r=savipww&source=share_link"
-  }
- ],
+ "balance": "$97.89",
+ "cash": "$97.89",
+ "pnl_pct": 3.38,
+ "pnl_pct_label": "+3.38%",
+ "positions": [],
+ "trades": [],
  "coins": [
   {
-   "symbol": "mP144P",
+   "symbol": "sunk",
    "time": "23:01",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=mP144PYL6aCrEHx3H4yN1ZEhLkX17gFVoYnDdL1pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "mP144PYL6aCrEHx3H4yN1ZEhLkX17gFVoYnDdL1pump"
   },
   {
    "symbol": "GG",
    "time": "22:59",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $9.4K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=FZbDfNnSoypZGBvKKNVNnL29mQVdJrD7EBXzMXKLpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "FZbDfNnSoypZGBvKKNVNnL29mQVdJrD7EBXzMXKLpump"
   },
@@ -70,7 +46,7 @@
   {
    "symbol": "BTCTO",
    "time": "21:31",
-   "status": "Bought",
+   "status": "Bought, then trail +3.20",
    "verdict": "bought",
    "link": "https://fomo.family/coin?address=Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump"
@@ -149,11 +125,11 @@
   }
  ],
  "funnel": {
-  "seen": 68,
+  "seen": 67,
   "passed": 6,
   "kills": {
    "top N hold N%": 4,
-   "liq $NK": 41,
+   "liq $NK": 43,
    "+N% in Nh": 5,
    "dropped: unknown to DexScreener": 3
   },
@@ -196,8 +172,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T23:01:53+08:00",
+ "updated_at": "2026-12-06T00:10:54+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 99.64,
- "cash_usd": 91.89
+ "balance_usd": 97.89,
+ "cash_usd": 97.89
 }
