@@ -1,23 +1,23 @@
 {
- "updated": "Sat 05 Dec 21:46 MYT",
+ "updated": "Sat 05 Dec 22:07 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-12-05",
- "balance": "$98.17",
- "cash": "$83.33",
- "pnl_pct": 3.67,
- "pnl_pct_label": "+3.67%",
+ "balance": "$100.56",
+ "cash": "$91.89",
+ "pnl_pct": 6.21,
+ "pnl_pct_label": "+6.21%",
  "positions": [
   {
    "symbol": "BTCTO",
    "size": "$11.36",
    "entry": "4.6857143e-05",
-   "now": "6.121e-05",
-   "pnl_pct": 30.6,
+   "now": "7.153e-05",
+   "pnl_pct": 52.7,
    "stop": "3.9828571e-05",
    "tp": "7.0285714e-05",
-   "tp_done": false,
+   "tp_done": true,
    "trail": true,
    "link": "https://fomo.family/coin?address=Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump&chainId=1399811149&r=savipww&source=share_link"
   }
@@ -38,8 +38,8 @@
   {
    "symbol": "DOOROC",
    "time": "21:43",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=unHx8ETHgNuAh6sn9fDUFxXsPJS5wwhcqxUuG1Jpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "unHx8ETHgNuAh6sn9fDUFxXsPJS5wwhcqxUuG1Jpump"
   },
@@ -153,7 +153,7 @@
   "passed": 6,
   "kills": {
    "top N hold N%": 4,
-   "liq $NK": 40,
+   "liq $NK": 41,
    "+N% in Nh": 5,
    "dropped: unknown to DexScreener": 3
   },
@@ -196,8 +196,8 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T21:46:24+08:00",
+ "updated_at": "2026-12-05T22:07:17+08:00",
  "paper_start_usd": 150.0,
- "balance_usd": 98.17,
- "cash_usd": 83.33
+ "balance_usd": 100.56,
+ "cash_usd": 91.89
 }
