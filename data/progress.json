@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 20:46 MYT",
+ "updated": "Sat 05 Dec 20:52 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,6 +12,22 @@
  "trades": [],
  "coins": [
   {
+   "symbol": "Bn9oW3",
+   "time": "20:51",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8"
+  },
+  {
+   "symbol": "SAFE",
+   "time": "20:49",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=5TnaHZCkMJ2GigMNS52sDNRUQPQYeiKpEtBhgWtUpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "5TnaHZCkMJ2GigMNS52sDNRUQPQYeiKpEtBhgWtUpump"
+  },
+  {
    "symbol": "Sitoshi",
    "time": "20:45",
    "status": "Waiting for the 10 min mark",
@@ -20,7 +36,7 @@
    "address": "8ceunHgjkUpsUFEEgZCTo1DbGMFfFnsD5z6AkxNZpump"
   },
   {
-   "symbol": "FHAS1T",
+   "symbol": "satoshi",
    "time": "20:45",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -106,26 +122,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=7uYLgW6bYYMM3AEn7UDKMhSzCP3pxBKKGF9Di8pLpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7uYLgW6bYYMM3AEn7UDKMhSzCP3pxBKKGF9Di8pLpump"
-  },
-  {
-   "symbol": "QMONEY",
-   "time": "19:55",
-   "status": "Analyst refused: liquidity down 89%",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=8zg387gDCeiJXC3BGCbw1cpehHZkHx1afVRWy2d8pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "8zg387gDCeiJXC3BGCbw1cpehHZkHx1afVRWy2d8pump"
-  },
-  {
-   "symbol": "5sb5Xe",
-   "time": "19:33",
-   "status": "Scanner killed: dropped: unknown to DexScreener",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=5sb5XeC6N7grQuECj2yFU7FscMkgrqEyTX7e9WUypump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "5sb5XeC6N7grQuECj2yFU7FscMkgrqEyTX7e9WUypump"
   }
  ],
  "funnel": {
-  "seen": 56,
+  "seen": 58,
   "passed": 3,
   "kills": {
    "top N hold N%": 4,
@@ -171,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T20:46:56+08:00",
+ "updated_at": "2026-12-05T20:52:01+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
