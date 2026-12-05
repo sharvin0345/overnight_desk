@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 07:04 MYT",
+ "updated": "Sat 05 Dec 08:10 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,10 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "7MN8mS",
+   "symbol": "DUVAL",
    "time": "07:04",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.4K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7MN8mSALKqe7SiyCe1Q44aac7MdVSEErq9yB28Nipump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7MN8mSALKqe7SiyCe1Q44aac7MdVSEErq9yB28Nipump"
   },
@@ -125,14 +125,14 @@
   }
  ],
  "funnel": {
-  "seen": 120,
+  "seen": 113,
   "passed": 11,
   "kills": {
-   "copycat of BUFFETT": 2,
    "liq $NK": 64,
-   "dropped: unknown to DexScreener": 4,
    "+N% in Nh": 10,
+   "dropped: unknown to DexScreener": 3,
    "top N hold N%": 16,
+   "copycat of BUFFETT": 1,
    "copycat of Warren": 1
   },
   "refusals": {
@@ -164,7 +164,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -174,7 +174,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T07:04:02+08:00",
+ "updated_at": "2026-12-05T08:10:03+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
