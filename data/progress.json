@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 19:19 MYT",
+ "updated": "Sat 05 Dec 19:24 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,23 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "Cwr8VZ",
+   "symbol": "JSN",
+   "time": "19:22",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=EP1mUmfyBVTYPfhyPwWXRgWDpb6fsYeSKjbHWkUwpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "EP1mUmfyBVTYPfhyPwWXRgWDpb6fsYeSKjbHWkUwpump"
+  },
+  {
+   "symbol": "Warren",
+   "time": "19:21",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=2JiX5JWjrCfXHpeFrj1JZwK5V14SjzGEDEECuaF4pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "2JiX5JWjrCfXHpeFrj1JZwK5V14SjzGEDEECuaF4pump"
+  },
+  {
+   "symbol": "DRDOGE",
    "time": "19:19",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -106,32 +122,16 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=8Zxtdym1q8wE87b8AWcTMMSzvon4LvgEcyiXbJhjpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "8Zxtdym1q8wE87b8AWcTMMSzvon4LvgEcyiXbJhjpump"
-  },
-  {
-   "symbol": "NO",
-   "time": "18:24",
-   "status": "Analyst refused: liquidity down 81%",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=928aKWPtAymQCek2TXuspmXWfrD81K2ak3ZMTLjfpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "928aKWPtAymQCek2TXuspmXWfrD81K2ak3ZMTLjfpump"
-  },
-  {
-   "symbol": "EVIL",
-   "time": "18:21",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6XBmfpkTBmKXDNUp9UKKHqaXuAeV64BTKfXU7fJipump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6XBmfpkTBmKXDNUp9UKKHqaXuAeV64BTKfXU7fJipump"
   }
  ],
  "funnel": {
-  "seen": 37,
+  "seen": 39,
   "passed": 1,
   "kills": {
    "liq $NK": 23,
    "top N hold N%": 3,
    "+N% in Nh": 2,
-   "dropped: unknown to DexScreener": 1
+   "dropped: unknown to DexScreener": 2
   },
   "refusals": {
    "liquidity down 81%": 1
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T19:19:17+08:00",
+ "updated_at": "2026-12-05T19:24:22+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
