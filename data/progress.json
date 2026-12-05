@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 20:22 MYT",
+ "updated": "Sat 05 Dec 20:27 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -14,24 +14,24 @@
   {
    "symbol": "Sitoshi",
    "time": "20:15",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.2K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=Cp8oxebFUpYWqZMLgEtJ2WS9MCZ51MBV6kBotYbWpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Cp8oxebFUpYWqZMLgEtJ2WS9MCZ51MBV6kBotYbWpump"
   },
   {
    "symbol": "spot",
    "time": "20:13",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=BK3ouc5ZaUmrd9NmEn73uQWQiDda4nMEgzJubUgApump&chainId=1399811149&r=savipww&source=share_link",
    "address": "BK3ouc5ZaUmrd9NmEn73uQWQiDda4nMEgzJubUgApump"
   },
   {
    "symbol": "QMONEY",
    "time": "20:12",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst refused: insiders hold 117%",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=9nshM53AAjpZP4seKQwjYjYRYWjcJDZf7c19pjbpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9nshM53AAjpZP4seKQwjYjYRYWjcJDZf7c19pjbpump"
   },
@@ -78,8 +78,8 @@
   {
    "symbol": "BUY",
    "time": "19:33",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: top 10 hold 97%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7yefNjoRYTH87sSorWp12kfcVxvDEteWV9SQ5Qmrpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7yefNjoRYTH87sSorWp12kfcVxvDEteWV9SQ5Qmrpump"
   },
@@ -126,16 +126,17 @@
  ],
  "funnel": {
   "seen": 50,
-  "passed": 2,
+  "passed": 3,
   "kills": {
-   "top N hold N%": 3,
-   "liq $NK": 29,
+   "top N hold N%": 4,
+   "liq $NK": 31,
    "+N% in Nh": 3,
    "dropped: unknown to DexScreener": 2
   },
   "refusals": {
    "liquidity down 81%": 1,
-   "liquidity down 89%": 1
+   "liquidity down 89%": 1,
+   "insiders hold 117%": 1
   }
  },
  "bots": [
@@ -170,7 +171,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T20:22:54+08:00",
+ "updated_at": "2026-12-05T20:27:58+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
