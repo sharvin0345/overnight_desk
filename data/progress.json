@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 00:10 MYT",
+ "updated": "Sun 06 Dec 01:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -125,13 +125,13 @@
   }
  ],
  "funnel": {
-  "seen": 67,
+  "seen": 66,
   "passed": 6,
   "kills": {
-   "top N hold N%": 4,
-   "liq $NK": 43,
+   "liq $NK": 42,
    "+N% in Nh": 5,
-   "dropped: unknown to DexScreener": 3
+   "dropped: unknown to DexScreener": 3,
+   "top N hold N%": 3
   },
   "refusals": {
    "liquidity down 81%": 1,
@@ -172,7 +172,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T00:10:54+08:00",
+ "updated_at": "2026-12-06T01:05:36+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 97.89,
  "cash_usd": 97.89
