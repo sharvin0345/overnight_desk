@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 18:43 MYT",
+ "updated": "Sat 05 Dec 18:52 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,18 +12,26 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "TROLLF5",
-   "time": "18:40",
+   "symbol": "Freeze",
+   "time": "18:49",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump"
+  },
+  {
+   "symbol": "TROLLF5",
+   "time": "18:40",
+   "status": "Scanner killed: liq $9.4K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=9xeeQ4bGsiT73YQ3RjVdgRMXTFDE7d9GtJ6RndNEpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9xeeQ4bGsiT73YQ3RjVdgRMXTFDE7d9GtJ6RndNEpump"
   },
   {
    "symbol": "QAURA",
    "time": "18:34",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: +11550% in 1h",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=P6Z69PFrZp4aEQoNqPk2aKqJL3b1TKB4HewrnGspump&chainId=1399811149&r=savipww&source=share_link",
    "address": "P6Z69PFrZp4aEQoNqPk2aKqJL3b1TKB4HewrnGspump"
   },
@@ -114,23 +122,15 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=FBAU36hh6ho8UH6EfhEbNk7AQTmmj6khofaSXZm3pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "FBAU36hh6ho8UH6EfhEbNk7AQTmmj6khofaSXZm3pump"
-  },
-  {
-   "symbol": "RENT",
-   "time": "16:08",
-   "status": "Scanner killed: liq $4.2K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Ewc8QSwnrzSkW5rC437HtrWs3EA523NoyZk9Y3Rcpump"
   }
  ],
  "funnel": {
-  "seen": 32,
+  "seen": 33,
   "passed": 1,
   "kills": {
-   "liq $NK": 18,
+   "liq $NK": 19,
    "top N hold N%": 2,
-   "+N% in Nh": 1,
+   "+N% in Nh": 2,
    "dropped: unknown to DexScreener": 1
   },
   "refusals": {
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T18:43:02+08:00",
+ "updated_at": "2026-12-05T18:52:30+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
