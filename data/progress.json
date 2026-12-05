@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 01:05 MYT",
+ "updated": "Sun 06 Dec 05:01 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,22 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "$MFRG",
+   "time": "02:08",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=7F9vwhXKiULJ4qX2JFHxT3Sb323TrE7gTHG9qYMWpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "7F9vwhXKiULJ4qX2JFHxT3Sb323TrE7gTHG9qYMWpump"
+  },
+  {
+   "symbol": "Rockstar",
+   "time": "02:07",
+   "status": "Scanner killed: liq $1.1K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=AbcNJxSa189WKYQNhzmeMdxxbpZPUmmX7FCQcZXMpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "AbcNJxSa189WKYQNhzmeMdxxbpZPUmmX7FCQcZXMpump"
+  },
   {
    "symbol": "sunk",
    "time": "23:01",
@@ -106,29 +122,13 @@
    "verdict": "pass",
    "link": "https://fomo.family/coin?address=5TnaHZCkMJ2GigMNS52sDNRUQPQYeiKpEtBhgWtUpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "5TnaHZCkMJ2GigMNS52sDNRUQPQYeiKpEtBhgWtUpump"
-  },
-  {
-   "symbol": "Sitoshi",
-   "time": "20:45",
-   "status": "Scanner killed: liq $1.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=8ceunHgjkUpsUFEEgZCTo1DbGMFfFnsD5z6AkxNZpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "8ceunHgjkUpsUFEEgZCTo1DbGMFfFnsD5z6AkxNZpump"
-  },
-  {
-   "symbol": "satoshi",
-   "time": "20:45",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=FHAS1TRsGCB76obrc3bkSPsLLTXK3RBteUTMg4hKpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "FHAS1TRsGCB76obrc3bkSPsLLTXK3RBteUTMg4hKpump"
   }
  ],
  "funnel": {
-  "seen": 66,
+  "seen": 64,
   "passed": 6,
   "kills": {
-   "liq $NK": 42,
+   "liq $NK": 43,
    "+N% in Nh": 5,
    "dropped: unknown to DexScreener": 3,
    "top N hold N%": 3
@@ -162,7 +162,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -172,7 +172,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T01:05:36+08:00",
+ "updated_at": "2026-12-06T05:01:08+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 97.89,
  "cash_usd": 97.89
