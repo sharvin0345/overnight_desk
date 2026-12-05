@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 18:17 MYT",
+ "updated": "Sat 05 Dec 18:22 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,30 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "6XBmfp",
+   "time": "18:21",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=6XBmfpkTBmKXDNUp9UKKHqaXuAeV64BTKfXU7fJipump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "6XBmfpkTBmKXDNUp9UKKHqaXuAeV64BTKfXU7fJipump"
+  },
+  {
+   "symbol": "Stewie",
+   "time": "18:19",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=8B7SmWDqTTghF4pcQKqHfLZBH1A8cS4GKmiDh1zQpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "8B7SmWDqTTghF4pcQKqHfLZBH1A8cS4GKmiDh1zQpump"
+  },
+  {
+   "symbol": "HFnVAp",
+   "time": "18:18",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=HFnVAphpuj3z9STmrnAT8ximhmeVozTrvdBotUXCpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "HFnVAphpuj3z9STmrnAT8ximhmeVozTrvdBotUXCpump"
+  },
   {
    "symbol": "NO",
    "time": "18:13",
@@ -98,34 +122,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump"
-  },
-  {
-   "symbol": "Holders",
-   "time": "08:10",
-   "status": "Scanner killed: liq $1.5K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump"
-  },
-  {
-   "symbol": "DUVAL",
-   "time": "07:04",
-   "status": "Scanner killed: liq $1.4K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=7MN8mSALKqe7SiyCe1Q44aac7MdVSEErq9yB28Nipump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "7MN8mSALKqe7SiyCe1Q44aac7MdVSEErq9yB28Nipump"
-  },
-  {
-   "symbol": "WWJD",
-   "time": "07:01",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=E2qkjqGsDJcJ8BuKeoEd6i9VrymbQ8RHvACzidvmpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "E2qkjqGsDJcJ8BuKeoEd6i9VrymbQ8RHvACzidvmpump"
   }
  ],
  "funnel": {
-  "seen": 22,
+  "seen": 25,
   "passed": 0,
   "kills": {
    "liq $NK": 11,
@@ -167,7 +167,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T18:17:20+08:00",
+ "updated_at": "2026-12-05T18:22:24+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
