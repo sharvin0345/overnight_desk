@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 19:34 MYT",
+ "updated": "Sat 05 Dec 19:39 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -28,7 +28,7 @@
    "address": "7yefNjoRYTH87sSorWp12kfcVxvDEteWV9SQ5Qmrpump"
   },
   {
-   "symbol": "Di5J9H",
+   "symbol": "SAD",
    "time": "19:32",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T19:34:35+08:00",
+ "updated_at": "2026-12-05T19:39:39+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
