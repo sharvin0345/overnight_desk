@@ -1,5 +1,5 @@
 {
- "updated": "Sat 05 Dec 18:22 MYT",
+ "updated": "Sat 05 Dec 18:27 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,23 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "6XBmfp",
+   "symbol": "Light",
+   "time": "18:24",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=8Zxtdym1q8wE87b8AWcTMMSzvon4LvgEcyiXbJhjpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "8Zxtdym1q8wE87b8AWcTMMSzvon4LvgEcyiXbJhjpump"
+  },
+  {
+   "symbol": "NO",
+   "time": "18:24",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=928aKWPtAymQCek2TXuspmXWfrD81K2ak3ZMTLjfpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "928aKWPtAymQCek2TXuspmXWfrD81K2ak3ZMTLjfpump"
+  },
+  {
+   "symbol": "EVIL",
    "time": "18:21",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -38,8 +54,8 @@
   {
    "symbol": "NO",
    "time": "18:13",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $1.1K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7BQpo5ACHjMB6hkywRj5Zd6JHcMt3A3s26T5mREHpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7BQpo5ACHjMB6hkywRj5Zd6JHcMt3A3s26T5mREHpump"
   },
@@ -106,29 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=GSknEBVLPAjjccmhimTkqgiDE3F1domQGnbMv2uXpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "GSknEBVLPAjjccmhimTkqgiDE3F1domQGnbMv2uXpump"
-  },
-  {
-   "symbol": "Homeless",
-   "time": "08:13",
-   "status": "Scanner killed: liq $1.4K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "DY4AidJai15buYfsJSA8gHPR8K5dEDRLmv5XwXjmpump"
-  },
-  {
-   "symbol": "SpaceX",
-   "time": "08:13",
-   "status": "Scanner killed: liq $1.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Hnks4wdn7iZrLXuhoD8dc7cYtpecJzAKeYF9BQ83pump"
   }
  ],
  "funnel": {
-  "seen": 25,
+  "seen": 27,
   "passed": 0,
   "kills": {
-   "liq $NK": 11,
+   "liq $NK": 12,
    "top N hold N%": 2,
    "+N% in Nh": 1,
    "dropped: unknown to DexScreener": 1
@@ -167,7 +167,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-05T18:22:24+08:00",
+ "updated_at": "2026-12-05T18:27:48+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.69,
  "cash_usd": 94.69
