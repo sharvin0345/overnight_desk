@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 11:39 MYT",
+ "updated": "Sun 06 Dec 11:45 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "Rally",
+   "time": "11:44",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=8oa4K9mLuuCgttmYUYftPGeor237BFwVi275MoKZpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "8oa4K9mLuuCgttmYUYftPGeor237BFwVi275MoKZpump"
+  },
   {
    "symbol": "IRAN OIL",
    "time": "11:36",
@@ -125,18 +133,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=EkuTjzVyub6P14wmg1KMoydLHA1JVstvEkyJfXX2pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "EkuTjzVyub6P14wmg1KMoydLHA1JVstvEkyJfXX2pump"
-  },
-  {
-   "symbol": "PIG-1",
-   "time": "11:06",
-   "status": "Scanner killed: liq $5.5K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=7g3zzCXV6udhRTMBsXrJeQhbUjdDfy7D8oPujWyRpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "7g3zzCXV6udhRTMBsXrJeQhbUjdDfy7D8oPujWyRpump"
   }
  ],
  "funnel": {
-  "seen": 92,
+  "seen": 93,
   "passed": 7,
   "kills": {
    "top N hold N%": 6,
@@ -183,7 +183,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T11:39:00+08:00",
+ "updated_at": "2026-12-06T11:45:17+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
