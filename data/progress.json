@@ -1,5 +1,5 @@
 {
- "updated": "Mon 07 Dec 00:15 MYT",
+ "updated": "Mon 07 Dec 01:04 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,10 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "4L2D34",
+   "symbol": "SIMBA",
    "time": "00:06",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $2.4K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump&chainId=1399811149&r=savipww&source=share_link",
    "address": "4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump"
   },
@@ -128,7 +128,7 @@
   "seen": 87,
   "passed": 1,
   "kills": {
-   "liq $NK": 64,
+   "liq $NK": 65,
    "+N% in Nh": 11,
    "top N hold N%": 9
   },
@@ -166,7 +166,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T00:15:24+08:00",
+ "updated_at": "2026-12-07T01:04:11+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
