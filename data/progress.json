@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 12:53 MYT",
+ "updated": "Sun 06 Dec 13:00 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -33,24 +33,24 @@
   {
    "symbol": "$AURA",
    "time": "12:49",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=AHiBxWHBfMHygDrby5dqkhWu1ied8z9rKTYEMJrJpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "AHiBxWHBfMHygDrby5dqkhWu1ied8z9rKTYEMJrJpump"
   },
   {
    "symbol": "$AETHR",
    "time": "12:49",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.1K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=oeQpZXzscuBsqXvroDNEzitB7xR83GGCdibVQQ6pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "oeQpZXzscuBsqXvroDNEzitB7xR83GGCdibVQQ6pump"
   },
   {
    "symbol": "3AMCEO",
    "time": "12:46",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=E4yRsXmuzkua2K1eicPJPkNj78XiTkpiq6BREzpcpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "E4yRsXmuzkua2K1eicPJPkNj78XiTkpiq6BREzpcpump"
   },
@@ -140,7 +140,7 @@
   "passed": 7,
   "kills": {
    "top N hold N%": 11,
-   "liq $NK": 78,
+   "liq $NK": 81,
    "+N% in Nh": 14,
    "dropped: unknown to DexScreener": 2
   },
@@ -183,7 +183,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T12:53:13+08:00",
+ "updated_at": "2026-12-06T13:00:34+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
