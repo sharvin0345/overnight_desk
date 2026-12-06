@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 12:42 MYT",
+ "updated": "Sun 06 Dec 12:48 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "3AMCEO",
+   "time": "12:46",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=E4yRsXmuzkua2K1eicPJPkNj78XiTkpiq6BREzpcpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "E4yRsXmuzkua2K1eicPJPkNj78XiTkpiq6BREzpcpump"
+  },
   {
    "symbol": "CLDREPLAY",
    "time": "12:32",
@@ -125,18 +133,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=22xH8yAdwRwQMfP4ccoLosbYFJHScg3ukKLUDSUbpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "22xH8yAdwRwQMfP4ccoLosbYFJHScg3ukKLUDSUbpump"
-  },
-  {
-   "symbol": "rat",
-   "time": "11:51",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=TPhSiB6uLpLgsRjrxZqneXzRW7CADNhXxBB1RXSpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "TPhSiB6uLpLgsRjrxZqneXzRW7CADNhXxBB1RXSpump"
   }
  ],
  "funnel": {
-  "seen": 114,
+  "seen": 115,
   "passed": 7,
   "kills": {
    "top N hold N%": 11,
@@ -183,7 +183,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T12:42:51+08:00",
+ "updated_at": "2026-12-06T12:48:09+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
