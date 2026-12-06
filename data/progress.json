@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 11:22 MYT",
+ "updated": "Sun 06 Dec 11:27 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "Jesus",
+   "time": "11:22",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FhvySALqXj31NpMPeMN2h3jVDSDSS6L6hSL175qspump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FhvySALqXj31NpMPeMN2h3jVDSDSS6L6hSL175qspump"
+  },
   {
    "symbol": "BERNARD",
    "time": "11:20",
@@ -38,16 +46,16 @@
   {
    "symbol": "rolow",
    "time": "11:17",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=6D93ZmcF9SzgBisKiGQPteK12YDX4WoiirwfJKSJpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6D93ZmcF9SzgBisKiGQPteK12YDX4WoiirwfJKSJpump"
   },
   {
    "symbol": "ALM",
    "time": "11:16",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $5.8K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=8rGQodLx6quXwr4MTvmuefiKvtDLJ36roGs7i2ggr3xu&chainId=1399811149&r=savipww&source=share_link",
    "address": "8rGQodLx6quXwr4MTvmuefiKvtDLJ36roGs7i2ggr3xu"
   },
@@ -114,22 +122,14 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=A7gfS9h1RJjfRc6RGJHhWytYKoFGd2zNFKw63YWnpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "A7gfS9h1RJjfRc6RGJHhWytYKoFGd2zNFKw63YWnpump"
-  },
-  {
-   "symbol": "qrBTC",
-   "time": "11:02",
-   "status": "Scanner killed: liq $1.3K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6fHJmKruyNYKqYDkbY6Btwdik5EkY1U5QGq8GJTDpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6fHJmKruyNYKqYDkbY6Btwdik5EkY1U5QGq8GJTDpump"
   }
  ],
  "funnel": {
-  "seen": 88,
+  "seen": 89,
   "passed": 6,
   "kills": {
    "top N hold N%": 4,
-   "liq $NK": 59,
+   "liq $NK": 61,
    "+N% in Nh": 10,
    "dropped: unknown to DexScreener": 2
   },
@@ -172,7 +172,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T11:22:26+08:00",
+ "updated_at": "2026-12-06T11:27:31+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 97.89,
  "cash_usd": 97.89
