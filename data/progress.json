@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 21:05 MYT",
+ "updated": "Sun 06 Dec 22:58 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -23,10 +23,18 @@
  ],
  "coins": [
   {
+   "symbol": "DOGE PAID",
+   "time": "22:00",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=35LKMTsGUGuczqkE1aTKAFs6YSFDux64F5AVEXfrpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "35LKMTsGUGuczqkE1aTKAFs6YSFDux64F5AVEXfrpump"
+  },
+  {
    "symbol": "MIKUDOG",
    "time": "21:05",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=so4Sc4MSrSPzFAkPuBCqjzToHvgP4VYujYvz6tmpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "so4Sc4MSrSPzFAkPuBCqjzToHvgP4VYujYvz6tmpump"
   },
@@ -125,22 +133,14 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=8FmN4gHWYuxVqW1TN6n783QdWbDZ88cpRQSTsP4egpmB&chainId=1399811149&r=savipww&source=share_link",
    "address": "8FmN4gHWYuxVqW1TN6n783QdWbDZ88cpRQSTsP4egpmB"
-  },
-  {
-   "symbol": "孫悟空",
-   "time": "13:16",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=E63d3uD3y9HQaJeC6g5GXTf6dewpF4tMH7uVKCk6pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "E63d3uD3y9HQaJeC6g5GXTf6dewpF4tMH7uVKCk6pump"
   }
  ],
  "funnel": {
-  "seen": 93,
-  "passed": 2,
+  "seen": 88,
+  "passed": 1,
   "kills": {
-   "+N% in Nh": 12,
-   "liq $NK": 69,
+   "liq $NK": 66,
+   "+N% in Nh": 11,
    "top N hold N%": 9
   },
   "refusals": {}
@@ -167,7 +167,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "open",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -177,7 +177,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T21:05:56+08:00",
+ "updated_at": "2026-12-06T22:58:40+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
