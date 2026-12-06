@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 12:48 MYT",
+ "updated": "Sun 06 Dec 12:53 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,30 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "CEXED",
+   "time": "12:52",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=F2rshypdHZso26Qk9uqM7pap6FjEf82MY4HGyhAspump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "F2rshypdHZso26Qk9uqM7pap6FjEf82MY4HGyhAspump"
+  },
+  {
+   "symbol": "$AURA",
+   "time": "12:49",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=AHiBxWHBfMHygDrby5dqkhWu1ied8z9rKTYEMJrJpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "AHiBxWHBfMHygDrby5dqkhWu1ied8z9rKTYEMJrJpump"
+  },
+  {
+   "symbol": "$AETHR",
+   "time": "12:49",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=oeQpZXzscuBsqXvroDNEzitB7xR83GGCdibVQQ6pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "oeQpZXzscuBsqXvroDNEzitB7xR83GGCdibVQQ6pump"
+  },
   {
    "symbol": "3AMCEO",
    "time": "12:46",
@@ -109,34 +133,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=HBQcjaEsLc73wmy4myUWY3igJXmfAGMB2hdcUFYCpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "HBQcjaEsLc73wmy4myUWY3igJXmfAGMB2hdcUFYCpump"
-  },
-  {
-   "symbol": "USAR",
-   "time": "11:59",
-   "status": "Scanner killed: +412291% in 1h",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=suBrraVaSc66CZTTGYwKDo2s1iJh6LRTV2jHJUvpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "suBrraVaSc66CZTTGYwKDo2s1iJh6LRTV2jHJUvpump"
-  },
-  {
-   "symbol": "KORICA",
-   "time": "11:58",
-   "status": "Scanner killed: liq $0.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=6KmYEhEZ6kK6ju2tuufDY878KL69EFwvd1MEjtQvo9gB&chainId=1399811149&r=savipww&source=share_link",
-   "address": "6KmYEhEZ6kK6ju2tuufDY878KL69EFwvd1MEjtQvo9gB"
-  },
-  {
-   "symbol": "FHC",
-   "time": "11:51",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=22xH8yAdwRwQMfP4ccoLosbYFJHScg3ukKLUDSUbpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "22xH8yAdwRwQMfP4ccoLosbYFJHScg3ukKLUDSUbpump"
   }
  ],
  "funnel": {
-  "seen": 115,
+  "seen": 118,
   "passed": 7,
   "kills": {
    "top N hold N%": 11,
@@ -183,7 +183,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T12:48:09+08:00",
+ "updated_at": "2026-12-06T12:53:13+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
