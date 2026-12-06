@@ -1,5 +1,5 @@
 {
- "updated": "Sun 06 Dec 18:59 MYT",
+ "updated": "Sun 06 Dec 19:26 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -22,6 +22,14 @@
   }
  ],
  "coins": [
+  {
+   "symbol": "DICE",
+   "time": "19:01",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=BMohXkBSDvsR8mYaSWgNJQw1ZHbJGXvSofxFgAvGpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "BMohXkBSDvsR8mYaSWgNJQw1ZHbJGXvSofxFgAvGpump"
+  },
   {
    "symbol": "GORF",
    "time": "17:27",
@@ -125,24 +133,16 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=3CWHCbTn6YWP3Hw2dkP661RkmiYSPuXkjwnXLm3Wpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "3CWHCbTn6YWP3Hw2dkP661RkmiYSPuXkjwnXLm3Wpump"
-  },
-  {
-   "symbol": "CEXED",
-   "time": "12:52",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=F2rshypdHZso26Qk9uqM7pap6FjEf82MY4HGyhAspump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "F2rshypdHZso26Qk9uqM7pap6FjEf82MY4HGyhAspump"
   }
  ],
  "funnel": {
-  "seen": 112,
+  "seen": 108,
   "passed": 6,
   "kills": {
-   "top N hold N%": 10,
-   "liq $NK": 83,
-   "dropped: unknown to DexScreener": 2,
-   "+N% in Nh": 14
+   "liq $NK": 80,
+   "+N% in Nh": 14,
+   "top N hold N%": 9,
+   "dropped: unknown to DexScreener": 1
   },
   "refusals": {
    "liquidity down 89%": 1,
@@ -182,7 +182,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-06T18:59:55+08:00",
+ "updated_at": "2026-12-06T19:26:24+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
