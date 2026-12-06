@@ -1,16 +1,24 @@
 {
- "updated": "Mon 07 Dec 06:06 MYT",
+ "updated": "Mon 07 Dec 07:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
- "session": "2026-12-06",
+ "session": "2026-12-07",
  "balance": "$96.89",
  "cash": "$96.89",
- "pnl_pct": -1.02,
- "pnl_pct_label": "-1.02%",
+ "pnl_pct": 0.0,
+ "pnl_pct_label": "+0.00%",
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "76VtjH",
+   "time": "07:05",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=76VtjHxB8vHgwaCwYimso6hLmo8WyV52ggsTRbzTpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "76VtjHxB8vHgwaCwYimso6hLmo8WyV52ggsTRbzTpump"
+  },
   {
    "symbol": "Picolas",
    "time": "05:08",
@@ -114,18 +122,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=JAjjRZ83YPtFF1VsR5g8UY7aYnXZdQi32Yzk1GVZpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "JAjjRZ83YPtFF1VsR5g8UY7aYnXZdQi32Yzk1GVZpump"
-  },
-  {
-   "symbol": "ACR",
-   "time": "17:02",
-   "status": "Scanner killed: liq $1.7K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=DLSr1v8QSCY1YGZZYYxVntV6oGQ4kLrBfauXr2Aspump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "DLSr1v8QSCY1YGZZYYxVntV6oGQ4kLrBfauXr2Aspump"
   }
  ],
  "funnel": {
-  "seen": 87,
+  "seen": 88,
   "passed": 1,
   "kills": {
    "liq $NK": 64,
@@ -156,7 +156,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -166,7 +166,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T06:06:53+08:00",
+ "updated_at": "2026-12-07T07:05:30+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
