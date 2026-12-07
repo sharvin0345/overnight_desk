@@ -1,5 +1,5 @@
 {
- "updated": "Tue 08 Dec 00:32 MYT",
+ "updated": "Tue 08 Dec 02:04 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,18 +12,18 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "7KZoWj",
+   "symbol": "John",
    "time": "00:08",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $8.2K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump"
   },
   {
    "symbol": "Ponzi",
    "time": "00:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=A2thr5S9NgRELeGWWiFg5VvS1U7CMyNBWRM6kspSpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "A2thr5S9NgRELeGWWiFg5VvS1U7CMyNBWRM6kspSpump"
   },
@@ -125,10 +125,10 @@
   }
  ],
  "funnel": {
-  "seen": 36,
+  "seen": 35,
   "passed": 5,
   "kills": {
-   "liq $NK": 17,
+   "liq $NK": 18,
    "top N hold N%": 6,
    "+N% in Nh": 1
   },
@@ -159,7 +159,7 @@
    "state": "ok"
   }
  ],
- "ws": "reconnecting",
+ "ws": "connecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-08T00:32:30+08:00",
+ "updated_at": "2026-12-08T02:04:41+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
