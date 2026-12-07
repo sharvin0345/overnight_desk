@@ -1,5 +1,5 @@
 {
- "updated": "Mon 07 Dec 10:02 MYT",
+ "updated": "Mon 07 Dec 11:53 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -14,8 +14,8 @@
   {
    "symbol": "Bitcoiner",
    "time": "09:08",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst refused: no data: dev",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7jwFgQjMnnxWH1dDNZdRGWed6bac112agJR2FAVepump"
   },
@@ -125,14 +125,16 @@
   }
  ],
  "funnel": {
-  "seen": 95,
+  "seen": 51,
   "passed": 1,
   "kills": {
-   "+N% in Nh": 11,
-   "liq $NK": 68,
-   "top N hold N%": 12
+   "liq $NK": 45,
+   "top N hold N%": 9,
+   "+N% in Nh": 4
   },
-  "refusals": {}
+  "refusals": {
+   "no data: dev": 1
+  }
  },
  "bots": [
   {
@@ -166,7 +168,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T10:02:30+08:00",
+ "updated_at": "2026-12-07T11:53:27+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
