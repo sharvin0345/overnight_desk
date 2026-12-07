@@ -1,6 +1,6 @@
 {
- "updated": "Mon 07 Dec 16:04 MYT",
- "source": "file (api down: URLError)",
+ "updated": "Mon 07 Dec 17:07 MYT",
+ "source": "api",
  "mode": "PAPER",
  "active": true,
  "session": "2026-12-07",
@@ -11,6 +11,22 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "FY1TWD",
+   "time": "17:07",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=FY1TWDdirP8fV9QFHzhpQHqQLACQSC24fSxJRczNpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "FY1TWDdirP8fV9QFHzhpQHqQLACQSC24fSxJRczNpump"
+  },
+  {
+   "symbol": "STACK",
+   "time": "17:03",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Pmf4z5Mqx33ARN4bRprNGjsgmLxXWpRCfjw7K5Rpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Pmf4z5Mqx33ARN4bRprNGjsgmLxXWpRCfjw7K5Rpump"
+  },
   {
    "symbol": "Prian",
    "time": "13:14",
@@ -106,26 +122,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC&chainId=1399811149&r=savipww&source=share_link",
    "address": "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC"
-  },
-  {
-   "symbol": "Fort Hood",
-   "time": "08:19",
-   "status": "Scanner killed: top 10 hold 37%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump"
-  },
-  {
-   "symbol": "$MHM",
-   "time": "08:06",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=DxuRaWAKKNzHLXUVrp39sZL9Q47NytZM1YbQTr8bpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "DxuRaWAKKNzHLXUVrp39sZL9Q47NytZM1YbQTr8bpump"
   }
  ],
  "funnel": {
-  "seen": 32,
+  "seen": 33,
   "passed": 3,
   "kills": {
    "liq $NK": 20,
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T17:02:43+08:00",
+ "updated_at": "2026-12-07T17:07:46+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
