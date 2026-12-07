@@ -1,5 +1,5 @@
 {
- "updated": "Mon 07 Dec 17:59 MYT",
+ "updated": "Mon 07 Dec 19:06 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,18 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "NVIDIA AI",
-   "time": "17:07",
+   "symbol": "AgenC",
+   "time": "17:59",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump"
+  },
+  {
+   "symbol": "NVIDIA AI",
+   "time": "17:07",
+   "status": "Scanner killed: top 10 hold 42%",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=FY1TWDdirP8fV9QFHzhpQHqQLACQSC24fSxJRczNpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "FY1TWDdirP8fV9QFHzhpQHqQLACQSC24fSxJRczNpump"
   },
@@ -114,23 +122,15 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=J33Q3m2yneaCHFt4F79wo34sdHHjz5yivkraKJPopump&chainId=1399811149&r=savipww&source=share_link",
    "address": "J33Q3m2yneaCHFt4F79wo34sdHHjz5yivkraKJPopump"
-  },
-  {
-   "symbol": "CTO",
-   "time": "08:19",
-   "status": "Scanner killed: liq $2.6K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC&chainId=1399811149&r=savipww&source=share_link",
-   "address": "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC"
   }
  ],
  "funnel": {
   "seen": 32,
   "passed": 3,
   "kills": {
-   "+N% in Nh": 2,
    "liq $NK": 20,
-   "top N hold N%": 4
+   "top N hold N%": 5,
+   "+N% in Nh": 1
   },
   "refusals": {
    "no data: dev": 1,
@@ -159,7 +159,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T17:59:40+08:00",
+ "updated_at": "2026-12-07T19:06:48+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
