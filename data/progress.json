@@ -1,5 +1,5 @@
 {
- "updated": "Tue 08 Dec 03:01 MYT",
+ "updated": "Tue 08 Dec 05:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,22 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "Gnk7dp",
+   "time": "03:03",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Gnk7dpfX8K2xmfbAP9hwspvSGhutCyzQKSnHxVrapump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Gnk7dpfX8K2xmfbAP9hwspvSGhutCyzQKSnHxVrapump"
+  },
+  {
+   "symbol": "Quantism",
+   "time": "03:01",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=Hmz9tt1Qu2QrHFvo1bo5boqKDw8bH9ANwD26iLMEhJi7&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Hmz9tt1Qu2QrHFvo1bo5boqKDw8bH9ANwD26iLMEhJi7"
+  },
   {
    "symbol": "5ASmZW",
    "time": "02:04",
@@ -106,26 +122,10 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=E7gKuLKjS2V1oZKEFnhkajQqNVj3o57w2rRxSCEFpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "E7gKuLKjS2V1oZKEFnhkajQqNVj3o57w2rRxSCEFpump"
-  },
-  {
-   "symbol": "HASH",
-   "time": "22:09",
-   "status": "Scanner killed: top 10 hold 29%",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH&chainId=1399811149&r=savipww&source=share_link",
-   "address": "9rpT23Qhhrh9D2WY6RmHuhyB2vcVsw9gcDfcTCapETCH"
-  },
-  {
-   "symbol": "EadTTP",
-   "time": "20:02",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=EadTTPKJTpF7JLKv82yzT4Y86mGanJc5DASKv5z8pump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "EadTTPKJTpF7JLKv82yzT4Y86mGanJc5DASKv5z8pump"
   }
  ],
  "funnel": {
-  "seen": 36,
+  "seen": 38,
   "passed": 5,
   "kills": {
    "liq $NK": 17,
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-08T03:01:18+08:00",
+ "updated_at": "2026-12-08T05:05:51+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
