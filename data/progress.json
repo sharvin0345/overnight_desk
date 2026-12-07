@@ -1,5 +1,5 @@
 {
- "updated": "Mon 07 Dec 15:04 MYT",
+ "updated": "Mon 07 Dec 16:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T15:04:28+08:00",
+ "updated_at": "2026-12-07T16:05:36+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
