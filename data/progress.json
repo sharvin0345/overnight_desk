@@ -1,5 +1,5 @@
 {
- "updated": "Mon 07 Dec 17:07 MYT",
+ "updated": "Mon 07 Dec 17:59 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,7 +12,7 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "FY1TWD",
+   "symbol": "NVIDIA AI",
    "time": "17:07",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
@@ -22,8 +22,8 @@
   {
    "symbol": "STACK",
    "time": "17:03",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=Pmf4z5Mqx33ARN4bRprNGjsgmLxXWpRCfjw7K5Rpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "Pmf4z5Mqx33ARN4bRprNGjsgmLxXWpRCfjw7K5Rpump"
   },
@@ -125,11 +125,11 @@
   }
  ],
  "funnel": {
-  "seen": 33,
+  "seen": 32,
   "passed": 3,
   "kills": {
-   "liq $NK": 20,
    "+N% in Nh": 2,
+   "liq $NK": 20,
    "top N hold N%": 4
   },
   "refusals": {
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T17:07:46+08:00",
+ "updated_at": "2026-12-07T17:59:40+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
