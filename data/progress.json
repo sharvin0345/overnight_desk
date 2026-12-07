@@ -1,5 +1,5 @@
 {
- "updated": "Mon 07 Dec 19:06 MYT",
+ "updated": "Mon 07 Dec 20:07 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "EadTTP",
+   "time": "20:02",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=EadTTPKJTpF7JLKv82yzT4Y86mGanJc5DASKv5z8pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "EadTTPKJTpF7JLKv82yzT4Y86mGanJc5DASKv5z8pump"
+  },
   {
    "symbol": "AgenC",
    "time": "17:59",
@@ -114,21 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=7u3RiZ94LdG8UJbCQ7rUQZNahMeDj8MZ3GxhuYoVpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "7u3RiZ94LdG8UJbCQ7rUQZNahMeDj8MZ3GxhuYoVpump"
-  },
-  {
-   "symbol": "WORTHLESS",
-   "time": "08:19",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=J33Q3m2yneaCHFt4F79wo34sdHHjz5yivkraKJPopump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "J33Q3m2yneaCHFt4F79wo34sdHHjz5yivkraKJPopump"
   }
  ],
  "funnel": {
-  "seen": 32,
+  "seen": 33,
   "passed": 3,
   "kills": {
-   "liq $NK": 20,
+   "liq $NK": 19,
    "top N hold N%": 5,
    "+N% in Nh": 1
   },
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-07T19:06:48+08:00",
+ "updated_at": "2026-12-07T20:07:44+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
