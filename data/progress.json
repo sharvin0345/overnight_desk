@@ -1,9 +1,9 @@
 {
- "updated": "Wed 09 Dec 06:07 MYT",
+ "updated": "Wed 09 Dec 06:59 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
- "session": "2026-12-08",
+ "session": "2026-12-09",
  "balance": "$96.89",
  "cash": "$96.89",
  "pnl_pct": 0.0,
@@ -12,18 +12,26 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "GVhqnw",
+   "symbol": "DICE",
+   "time": "06:11",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=CTgdRCuqeZBVuwEgtLWj4Nz4wk8YA8UM71vbfASupump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "CTgdRCuqeZBVuwEgtLWj4Nz4wk8YA8UM71vbfASupump"
+  },
+  {
+   "symbol": "FOMOCAT",
    "time": "06:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=GVhqnwrN9gmPUWSis1smY2Vqk9bPK6e3KgEHEpHTpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "GVhqnwrN9gmPUWSis1smY2Vqk9bPK6e3KgEHEpHTpump"
   },
   {
-   "symbol": "8fPPWz",
+   "symbol": "POKE",
    "time": "06:07",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=8fPPWzyPVEC9Jg66pT9ie5NxBzy83ZXT9Wg3TrEfpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "8fPPWzyPVEC9Jg66pT9ie5NxBzy83ZXT9Wg3TrEfpump"
   },
@@ -114,21 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=8ELdFcy59dwiRUFokk2Qw8h9fhpMsV94e8j6Supgpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "8ELdFcy59dwiRUFokk2Qw8h9fhpMsV94e8j6Supgpump"
-  },
-  {
-   "symbol": "MONY",
-   "time": "18:06",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=53GQstBg17vdNZaETgjk9sYWtMwZUy8RiFXGBpfwpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "53GQstBg17vdNZaETgjk9sYWtMwZUy8RiFXGBpfwpump"
   }
  ],
  "funnel": {
-  "seen": 24,
+  "seen": 25,
   "passed": 0,
   "kills": {
-   "liq $NK": 16,
+   "liq $NK": 19,
    "+N% in Nh": 1
   },
   "refusals": {}
@@ -165,7 +165,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-09T06:07:44+08:00",
+ "updated_at": "2026-12-09T06:59:28+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
