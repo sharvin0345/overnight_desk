@@ -1,5 +1,5 @@
 {
- "updated": "Tue 08 Dec 17:11 MYT",
+ "updated": "Tue 08 Dec 17:16 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "D8",
+   "time": "17:14",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump"
+  },
   {
    "symbol": "mew",
    "time": "15:07",
@@ -114,18 +122,10 @@
    "verdict": "waiting",
    "link": "https://fomo.family/coin?address=5ASmZWiQYgxgfkwmabfdPZBMYiV5Zso4itsNCNKCpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "5ASmZWiQYgxgfkwmabfdPZBMYiV5Zso4itsNCNKCpump"
-  },
-  {
-   "symbol": "PreweJ",
-   "time": "02:04",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF&chainId=1399811149&r=savipww&source=share_link",
-   "address": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF"
   }
  ],
  "funnel": {
-  "seen": 27,
+  "seen": 28,
   "passed": 2,
   "kills": {
    "liq $NK": 12,
@@ -168,7 +168,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-08T17:11:51+08:00",
+ "updated_at": "2026-12-08T17:16:55+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
