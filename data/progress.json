@@ -1,5 +1,5 @@
 {
- "updated": "Tue 08 Dec 17:16 MYT",
+ "updated": "Tue 08 Dec 18:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -14,8 +14,8 @@
   {
    "symbol": "D8",
    "time": "17:14",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "esU3VLkhhmWwyDaeaubCHFPDWVgzBbrj1WHLRzWpump"
   },
@@ -125,11 +125,11 @@
   }
  ],
  "funnel": {
-  "seen": 28,
+  "seen": 27,
   "passed": 2,
   "kills": {
+   "top N hold N%": 2,
    "liq $NK": 12,
-   "top N hold N%": 3,
    "+N% in Nh": 1
   },
   "refusals": {
@@ -168,7 +168,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-08T17:16:55+08:00",
+ "updated_at": "2026-12-08T18:05:38+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
