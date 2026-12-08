@@ -1,9 +1,9 @@
 {
- "updated": "Tue 08 Dec 06:00 MYT",
+ "updated": "Tue 08 Dec 08:00 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
- "session": "2026-12-07",
+ "session": "2026-12-08",
  "balance": "$96.89",
  "cash": "$96.89",
  "pnl_pct": 0.0,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "ch",
+   "time": "07:59",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=6ySL4E7LTTWkzC2KpMhaKiYgjsnaNVjmQEw2p6Kepump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "6ySL4E7LTTWkzC2KpMhaKiYgjsnaNVjmQEw2p6Kepump"
+  },
   {
    "symbol": "solANON",
    "time": "05:06",
@@ -114,21 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=EY1fQJQnMVhjhj9WiTAt5HsF6DHxfq26sCqgEfSipump&chainId=1399811149&r=savipww&source=share_link",
    "address": "EY1fQJQnMVhjhj9WiTAt5HsF6DHxfq26sCqgEfSipump"
-  },
-  {
-   "symbol": "$ANSEM",
-   "time": "22:09",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=4YGpAdsDpvVU4TyHxunn3WAXzfZeK6enNrN3nKvApump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "4YGpAdsDpvVU4TyHxunn3WAXzfZeK6enNrN3nKvApump"
   }
  ],
  "funnel": {
   "seen": 38,
   "passed": 5,
   "kills": {
-   "liq $NK": 18,
+   "liq $NK": 17,
    "top N hold N%": 6,
    "+N% in Nh": 1
   },
@@ -169,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-08T06:00:00+08:00",
+ "updated_at": "2026-12-08T08:00:43+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
