@@ -1,5 +1,5 @@
 {
- "updated": "Tue 08 Dec 19:59 MYT",
+ "updated": "Tue 08 Dec 22:00 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "SPACEDOG",
+   "time": "21:04",
+   "status": "Scanner killed: liq $2.4K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump"
+  },
   {
    "symbol": "wind",
    "time": "19:00",
@@ -114,14 +122,6 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump&chainId=1399811149&r=savipww&source=share_link",
    "address": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump"
-  },
-  {
-   "symbol": "Gnk7dp",
-   "time": "03:03",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=Gnk7dpfX8K2xmfbAP9hwspvSGhutCyzQKSnHxVrapump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "Gnk7dpfX8K2xmfbAP9hwspvSGhutCyzQKSnHxVrapump"
   }
  ],
  "funnel": {
@@ -129,7 +129,7 @@
   "passed": 2,
   "kills": {
    "top N hold N%": 2,
-   "liq $NK": 14,
+   "liq $NK": 15,
    "+N% in Nh": 1
   },
   "refusals": {
@@ -168,7 +168,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-08T19:59:30+08:00",
+ "updated_at": "2026-12-08T22:00:18+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
