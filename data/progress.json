@@ -1,5 +1,5 @@
 {
- "updated": "Wed 09 Dec 08:08 MYT",
+ "updated": "Wed 09 Dec 09:00 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,22 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "ZAZU",
+   "time": "08:11",
+   "status": "Scanner killed: liq $1.5K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=k74T3B5nPzvBhsAeoXpEdUSP1ecMxcsYBeihMzWdUn9&chainId=1399811149&r=savipww&source=share_link",
+   "address": "k74T3B5nPzvBhsAeoXpEdUSP1ecMxcsYBeihMzWdUn9"
+  },
+  {
+   "symbol": "FomoPay",
+   "time": "08:10",
+   "status": "Scanner killed: liq $6.9K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump"
+  },
   {
    "symbol": "5KfV6e",
    "time": "08:06",
@@ -106,29 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=HN7hC9MZqjnXPK6SmDzgLNVSpY5AMQYLU2vLAPvzpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "HN7hC9MZqjnXPK6SmDzgLNVSpY5AMQYLU2vLAPvzpump"
-  },
-  {
-   "symbol": "CpJWgs",
-   "time": "23:00",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=CpJWgsQfUbczMh21LL8osBWie2ih5sC9gUGayQJcpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "CpJWgsQfUbczMh21LL8osBWie2ih5sC9gUGayQJcpump"
-  },
-  {
-   "symbol": "SPACEDOG",
-   "time": "21:04",
-   "status": "Scanner killed: liq $2.4K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "48gFtnHMv5vksAS3ZwsMdpinLhKEYqd2n29F13ihpump"
   }
  ],
  "funnel": {
-  "seen": 23,
+  "seen": 25,
   "passed": 0,
   "kills": {
-   "liq $NK": 19,
+   "liq $NK": 21,
    "+N% in Nh": 1
   },
   "refusals": {}
@@ -165,7 +165,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-09T08:08:23+08:00",
+ "updated_at": "2026-12-09T09:00:42+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
