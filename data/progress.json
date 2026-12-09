@@ -1,5 +1,5 @@
 {
- "updated": "Wed 09 Dec 13:03 MYT",
+ "updated": "Wed 09 Dec 14:58 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "$LAST",
+   "time": "14:05",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=GeJr2JJBxQP1oWsL3b3exbUYtyj1CasajukqeaARpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "GeJr2JJBxQP1oWsL3b3exbUYtyj1CasajukqeaARpump"
+  },
   {
    "symbol": "HHYYan",
    "time": "11:59",
@@ -114,21 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=5QsWceKvro83d5wxyKuxc3ChzwXThHmx2MeRUt9Bpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "5QsWceKvro83d5wxyKuxc3ChzwXThHmx2MeRUt9Bpump"
-  },
-  {
-   "symbol": "NEXUS",
-   "time": "02:04",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=9VBQ2ts4Aurivt6mEJ8NR3pbfdZQeCiwJ731z8hspump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "9VBQ2ts4Aurivt6mEJ8NR3pbfdZQeCiwJ731z8hspump"
   }
  ],
  "funnel": {
-  "seen": 23,
+  "seen": 24,
   "passed": 0,
   "kills": {
-   "liq $NK": 19
+   "liq $NK": 20
   },
   "refusals": {}
  },
@@ -164,7 +164,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-09T13:03:22+08:00",
+ "updated_at": "2026-12-09T14:58:26+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
