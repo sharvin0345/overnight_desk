@@ -1,5 +1,5 @@
 {
- "updated": "Thu 10 Dec 03:07 MYT",
+ "updated": "Thu 10 Dec 05:06 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,10 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "3iU78x",
+   "symbol": "gwekko",
    "time": "03:06",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Analyst passed (score 97.0)",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC&chainId=1399811149&r=savipww&source=share_link",
    "address": "3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC"
   },
@@ -125,10 +125,10 @@
   }
  ],
  "funnel": {
-  "seen": 23,
-  "passed": 1,
+  "seen": 20,
+  "passed": 2,
   "kills": {
-   "liq $NK": 16
+   "liq $NK": 13
   },
   "refusals": {}
  },
@@ -164,7 +164,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-10T03:07:30+08:00",
+ "updated_at": "2026-12-10T05:06:42+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.34,
  "cash_usd": 94.34
