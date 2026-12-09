@@ -1,5 +1,5 @@
 {
- "updated": "Wed 09 Dec 21:03 MYT",
+ "updated": "Wed 09 Dec 22:05 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -25,8 +25,8 @@
   {
    "symbol": "$BOOnR",
    "time": "21:02",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
+   "status": "Scanner killed: liq $0.0K",
+   "verdict": "kill",
    "link": "https://fomo.family/coin?address=3HBJ1Ddc7mzsUpRonwYxwUqjoajWy6hMTivuqZ95pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "3HBJ1Ddc7mzsUpRonwYxwUqjoajWy6hMTivuqZ95pump"
   },
@@ -136,7 +136,7 @@
   }
  ],
  "funnel": {
-  "seen": 23,
+  "seen": 22,
   "passed": 1,
   "kills": {
    "liq $NK": 16
@@ -165,7 +165,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -175,7 +175,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-09T21:03:25+08:00",
+ "updated_at": "2026-12-09T22:05:55+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.34,
  "cash_usd": 94.34
