@@ -1,5 +1,5 @@
 {
- "updated": "Wed 09 Dec 11:00 MYT",
+ "updated": "Wed 09 Dec 13:03 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "HHYYan",
+   "time": "11:59",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=HHYYanaUk6QePDkwaeCyN3YED8LXsF629kZynWQZpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "HHYYanaUk6QePDkwaeCyN3YED8LXsF629kZynWQZpump"
+  },
   {
    "symbol": "PQC",
    "time": "09:01",
@@ -114,21 +122,13 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=9VBQ2ts4Aurivt6mEJ8NR3pbfdZQeCiwJ731z8hspump&chainId=1399811149&r=savipww&source=share_link",
    "address": "9VBQ2ts4Aurivt6mEJ8NR3pbfdZQeCiwJ731z8hspump"
-  },
-  {
-   "symbol": "BetOnBlak",
-   "time": "01:03",
-   "status": "Scanner killed: liq $0.1K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=637BfBdNF2yvzwd2Hz3zXLHyrih1VvXK8921qU4Vpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "637BfBdNF2yvzwd2Hz3zXLHyrih1VvXK8921qU4Vpump"
   }
  ],
  "funnel": {
   "seen": 23,
   "passed": 0,
   "kills": {
-   "liq $NK": 21
+   "liq $NK": 19
   },
   "refusals": {}
  },
@@ -164,7 +164,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-09T11:00:03+08:00",
+ "updated_at": "2026-12-09T13:03:22+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 96.89,
  "cash_usd": 96.89
