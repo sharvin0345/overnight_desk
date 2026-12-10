@@ -1,5 +1,5 @@
 {
- "updated": "Thu 10 Dec 20:04 MYT",
+ "updated": "Thu 10 Dec 21:06 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -11,6 +11,14 @@
  "positions": [],
  "trades": [],
  "coins": [
+  {
+   "symbol": "RUMORS",
+   "time": "20:05",
+   "status": "Scanner killed: liq $1.2K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=kTRKxUZuB83QcsknkPixozMGdmwN3Awt8XTCCdNpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "kTRKxUZuB83QcsknkPixozMGdmwN3Awt8XTCCdNpump"
+  },
   {
    "symbol": "Treasures",
    "time": "17:06",
@@ -114,21 +122,13 @@
    "verdict": "pass",
    "link": "https://fomo.family/coin?address=tezygMxXozC79ThuQsr517MQu1xTGtJymouZEdwpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "tezygMxXozC79ThuQsr517MQu1xTGtJymouZEdwpump"
-  },
-  {
-   "symbol": "gwekko",
-   "time": "03:06",
-   "status": "Analyst passed (score 97.0), then skip: no dip",
-   "verdict": "pass",
-   "link": "https://fomo.family/coin?address=3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC&chainId=1399811149&r=savipww&source=share_link",
-   "address": "3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC"
   }
  ],
  "funnel": {
   "seen": 21,
   "passed": 2,
   "kills": {
-   "liq $NK": 13,
+   "liq $NK": 14,
    "top N hold N%": 1,
    "dropped: unknown to DexScreener": 1
   },
@@ -158,7 +158,7 @@
    "state": "ok"
   }
  ],
- "ws": "open",
+ "ws": "reconnecting",
  "rules": {
   "stop_pct": 15,
   "tp_x": 1.5,
@@ -168,7 +168,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-10T20:04:40+08:00",
+ "updated_at": "2026-12-10T21:06:34+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.34,
  "cash_usd": 94.34
