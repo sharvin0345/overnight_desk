@@ -1,21 +1,61 @@
 {
- "updated": "Thu 10 Dec 06:06 MYT",
+ "updated": "Thu 10 Dec 10:00 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
- "session": "2026-12-09",
+ "session": "2026-12-10",
  "balance": "$94.34",
  "cash": "$94.34",
- "pnl_pct": -2.63,
- "pnl_pct_label": "-2.63%",
+ "pnl_pct": 0.0,
+ "pnl_pct_label": "+0.00%",
  "positions": [],
  "trades": [],
  "coins": [
   {
-   "symbol": "tezygM",
-   "time": "06:05",
+   "symbol": "kxKQqJ",
+   "time": "10:00",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=kxKQqJSY3vi1iQ7ZeKb69MDBQ5fWRRpTpmQPuCUpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "kxKQqJSY3vi1iQ7ZeKb69MDBQ5fWRRpTpmQPuCUpump"
+  },
+  {
+   "symbol": "HPzQbg",
+   "time": "10:00",
+   "status": "Waiting for the 10 min mark",
+   "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=HPzQbgLCZH665TMyQmgBXdYiXchyrFazqM2hANeSpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "HPzQbgLCZH665TMyQmgBXdYiXchyrFazqM2hANeSpump"
+  },
+  {
+   "symbol": "mayhem",
+   "time": "07:04",
+   "status": "Scanner killed: liq $0.2K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=ARUfsTMc9hizycAaTAX41Fup7ggpGXso9RfqCzu7pump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "ARUfsTMc9hizycAaTAX41Fup7ggpGXso9RfqCzu7pump"
+  },
+  {
+   "symbol": "CTO",
+   "time": "07:04",
+   "status": "Scanner killed: liq $1.9K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=DD66NfqpCKwAL6Jv4U3gFhNSEipvPHrigbdeBPDupump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "DD66NfqpCKwAL6Jv4U3gFhNSEipvPHrigbdeBPDupump"
+  },
+  {
+   "symbol": "Starknet",
+   "time": "07:03",
+   "status": "Scanner killed: liq $1.2K",
+   "verdict": "kill",
+   "link": "https://fomo.family/coin?address=6xGKtCmEKgAWhBSSdj6cUprhRdA2tZgusnT1DhHSpump&chainId=1399811149&r=savipww&source=share_link",
+   "address": "6xGKtCmEKgAWhBSSdj6cUprhRdA2tZgusnT1DhHSpump"
+  },
+  {
+   "symbol": "USOV",
+   "time": "06:05",
+   "status": "Analyst refused: dev sold",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=tezygMxXozC79ThuQsr517MQu1xTGtJymouZEdwpump&chainId=1399811149&r=savipww&source=share_link",
    "address": "tezygMxXozC79ThuQsr517MQu1xTGtJymouZEdwpump"
   },
@@ -82,55 +122,17 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=3HBJ1Ddc7mzsUpRonwYxwUqjoajWy6hMTivuqZ95pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "3HBJ1Ddc7mzsUpRonwYxwUqjoajWy6hMTivuqZ95pump"
-  },
-  {
-   "symbol": "Balognese",
-   "time": "19:06",
-   "status": "Scanner killed: liq $3.5K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx&chainId=1399811149&r=savipww&source=share_link",
-   "address": "BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx"
-  },
-  {
-   "symbol": "$LUTS",
-   "time": "15:59",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=9njRsepW7ktWHuVtXnF7tiaryF4XVmdnHmnZCvnRpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "9njRsepW7ktWHuVtXnF7tiaryF4XVmdnHmnZCvnRpump"
-  },
-  {
-   "symbol": "₿",
-   "time": "14:58",
-   "status": "Bought, then stop -2.55",
-   "verdict": "bought",
-   "link": "https://fomo.family/coin?address=5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump"
-  },
-  {
-   "symbol": "$LAST",
-   "time": "14:05",
-   "status": "Scanner killed: liq $0.0K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=GeJr2JJBxQP1oWsL3b3exbUYtyj1CasajukqeaARpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "GeJr2JJBxQP1oWsL3b3exbUYtyj1CasajukqeaARpump"
-  },
-  {
-   "symbol": "HHYYan",
-   "time": "11:59",
-   "status": "Waiting for the 10 min mark",
-   "verdict": "waiting",
-   "link": "https://fomo.family/coin?address=HHYYanaUk6QePDkwaeCyN3YED8LXsF629kZynWQZpump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "HHYYanaUk6QePDkwaeCyN3YED8LXsF629kZynWQZpump"
   }
  ],
  "funnel": {
-  "seen": 21,
-  "passed": 2,
+  "seen": 19,
+  "passed": 3,
   "kills": {
-   "liq $NK": 13
+   "liq $NK": 11
   },
-  "refusals": {}
+  "refusals": {
+   "dev sold": 1
+  }
  },
  "bots": [
   {
@@ -164,7 +166,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-10T06:06:38+08:00",
+ "updated_at": "2026-12-10T10:00:57+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.34,
  "cash_usd": 94.34
