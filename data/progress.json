@@ -1,5 +1,5 @@
 {
- "updated": "Thu 10 Dec 23:04 MYT",
+ "updated": "Thu 10 Dec 23:55 MYT",
  "source": "api",
  "mode": "PAPER",
  "active": true,
@@ -12,10 +12,18 @@
  "trades": [],
  "coins": [
   {
-   "symbol": "6tobGT",
-   "time": "23:04",
+   "symbol": "BABYBTC",
+   "time": "23:53",
    "status": "Waiting for the 10 min mark",
    "verdict": "waiting",
+   "link": "https://fomo.family/coin?address=92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH&chainId=1399811149&r=savipww&source=share_link",
+   "address": "92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH"
+  },
+  {
+   "symbol": "durio ",
+   "time": "23:04",
+   "status": "Analyst refused: score 65 < 70",
+   "verdict": "pass",
    "link": "https://fomo.family/coin?address=6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump&chainId=1399811149&r=savipww&source=share_link",
    "address": "6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump"
   },
@@ -114,26 +122,19 @@
    "verdict": "kill",
    "link": "https://fomo.family/coin?address=ARUfsTMc9hizycAaTAX41Fup7ggpGXso9RfqCzu7pump&chainId=1399811149&r=savipww&source=share_link",
    "address": "ARUfsTMc9hizycAaTAX41Fup7ggpGXso9RfqCzu7pump"
-  },
-  {
-   "symbol": "CTO",
-   "time": "07:04",
-   "status": "Scanner killed: liq $1.9K",
-   "verdict": "kill",
-   "link": "https://fomo.family/coin?address=DD66NfqpCKwAL6Jv4U3gFhNSEipvPHrigbdeBPDupump&chainId=1399811149&r=savipww&source=share_link",
-   "address": "DD66NfqpCKwAL6Jv4U3gFhNSEipvPHrigbdeBPDupump"
   }
  ],
  "funnel": {
-  "seen": 22,
-  "passed": 2,
+  "seen": 23,
+  "passed": 3,
   "kills": {
    "liq $NK": 14,
    "top N hold N%": 1,
    "dropped: unknown to DexScreener": 1
   },
   "refusals": {
-   "dev sold": 1
+   "dev sold": 1,
+   "score 65 < 70": 1
   }
  },
  "bots": [
@@ -168,7 +169,7 @@
  "signup": "https://fomo.family/r/savipww",
  "schema_version": 1,
  "timezone": "Asia/Kuala_Lumpur",
- "updated_at": "2026-12-10T23:04:36+08:00",
+ "updated_at": "2026-12-10T23:55:47+08:00",
  "paper_start_usd": 150.0,
  "balance_usd": 94.34,
  "cash_usd": 94.34
